@@ -590,13 +590,13 @@
   "publishers": [
    "BROCCOLI Co., Ltd."
   ],
+  "note": "含 DLC：After Episode Collection Vol.1、After Episode Collection Vol.2。",
   "dls": [
    {
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DUNLOGICAL%5B20260915%5D.zip"
    }
   ],
-  "note": "含 DLC：After Episode Collection Vol.1、After Episode Collection Vol.2。",
   "alias": [
    "アンロジカル"
   ]
@@ -4035,7 +4035,7 @@
   "plat": "PC",
   "orient": "乙女向",
   "release": "2011-06-30",
-  "transDate": "2026-09-14",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v6974",
   "vndbRelease": "r13819",
   "lang": "JP",
@@ -4049,10 +4049,22 @@
   "publishers": [
    "Sanctuary"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-09-14",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-11-28",
+    "ev": "重新翻译"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%9B%85%E6%81%8B%EF%BD%9EMIYAKO%EF%BD%9E%20%E6%9C%88%E8%A9%A0%E3%81%AE%E5%A4%A2%5B20260914%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%9B%85%E6%81%8B%EF%BD%9EMIYAKO%EF%BD%9E%E6%9C%88%E8%A9%A0%E3%81%AE%E5%A4%A2%5B20261128%5D.zip",
+    "d": "2026-11-28"
    }
   ],
   "alias": [
@@ -4068,7 +4080,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-04-19",
-  "transDate": "2026-09-13",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v8091",
   "vndbRelease": "r16326",
   "lang": "JP",
@@ -4084,10 +4096,22 @@
    "Otomate",
    "Sanctuary"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-09-13",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-11-28",
+    "ev": "重新翻译"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%9B%85%E6%81%8B%EF%BD%9EMIYAKO%EF%BD%9E%20%E3%81%82%E3%82%8F%E3%82%86%E3%81%8D%E3%81%AE%E3%81%86%E3%81%9F%E3%81%92%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%9B%85%E6%81%8B%EF%BD%9EMIYAKO%EF%BD%9E%20%E3%81%82%E3%82%8F%E3%82%86%E3%81%8D%E3%81%AE%E3%81%86%E3%81%9F%E3%81%92%5B20261128%5D.zip",
+    "d": "2026-11-28"
    }
   ],
   "alias": [
@@ -4306,7 +4330,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2014-04-24",
-  "transDate": "2026-09-13",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v12940",
   "vndbRelease": "r29091",
   "lang": "JP",
@@ -4321,10 +4345,22 @@
   "publishers": [
    "Idea Factory Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-09-13",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-11-28",
+    "ev": "重新翻译"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%AF%E3%83%AD%E3%83%8E%E3%82%B9%E3%82%BF%E3%82%B7%E3%82%A2%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%AF%E3%83%AD%E3%83%8E%E3%82%B9%E3%82%BF%E3%82%B7%E3%82%A2%5B20261128%5D.zip",
+    "d": "2026-11-28"
    }
   ],
   "alias": [
@@ -4630,7 +4666,7 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2016-05-26",
-  "transDate": "2026-09-13",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v18159",
   "vndbRelease": "r42130",
   "lang": "JP",
@@ -4644,10 +4680,22 @@
   "publishers": [
    "Idea Factory Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-09-13",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-11-28",
+    "ev": "重新翻译"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E9%8F%A1%E7%95%8C%E3%81%AE%E7%99%BD%E9%9B%AA%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E9%8F%A1%E7%95%8C%E3%81%AE%E7%99%BD%E9%9B%AA%5B20261128%5D.zip",
+    "d": "2026-11-28"
    }
   ],
   "alias": [
@@ -5063,12 +5111,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-08-29",
-  "transDate": "2026-10-01",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v7557",
   "vndbRelease": "r64156",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Otomate_BROTHERS CONFLICT Precious Baby（NS）.jpg",
   "brands": [
@@ -5077,10 +5126,27 @@
   "publishers": [
    "Idea Factory Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-01",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-11-28",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBROTHERS%20CONFLICT%20Precious%20Baby%5B20261001%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBROTHERS%20CONFLICT%20Precious%20Baby%5B20261001%5D.zip",
+    "d": "2026-10-01"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/4BRkdsg",
+    "d": "2026-11-28"
    }
   ],
   "alias": [
@@ -7495,7 +7561,7 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2015-06-18",
-  "transDate": "2026-09-14",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v1316",
   "vndbRelease": "r37027",
   "lang": "JP",
@@ -7509,10 +7575,22 @@
   "publishers": [
    "QuinRose"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-09-14",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-11-28",
+    "ev": "重新翻译"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E6%96%B0%E8%A3%85%E7%89%88%20%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%A8%E3%81%94%E4%B8%BB%E4%BA%BA%E6%A7%98%5B20260914%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E6%96%B0%E8%A3%85%E7%89%88%20%E9%AD%94%E6%B3%95%E4%BD%BF%E3%81%84%E3%81%A8%E3%81%94%E4%B8%BB%E4%BA%BA%E6%A7%98%5B20261128%5D.zip",
+    "d": "2026-11-28"
    }
   ],
   "alias": [
@@ -32266,6 +32344,499 @@
    "Hana Awase",
    "華アワセ",
    "花合"
+  ]
+ },
+ {
+  "name": "イヌワシ ～うらぶれ探偵とお嬢様刑事の池袋事件ファイル～",
+  "nameTbl": "イヌワシ ～うらぶれ探偵とお嬢様刑事の池袋事件ファイル～（NS）",
+  "brand": "orange inc.",
+  "publisher": "orange inc.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2020-03-26",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v28019",
+  "vndbRelease": "r69826",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/orange inc._イヌワシ ～うらぶれ探偵とお嬢様刑事の池袋事件ファイル～（NS）.jpg",
+  "brands": [
+   "orange inc."
+  ],
+  "publishers": [
+   "orange inc."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%A4%E3%83%8C%E3%83%AF%E3%82%B7%EF%BD%9E%E3%81%86%E3%82%89%E3%81%B6%E3%82%8C%E6%8E%A2%E5%81%B5%E3%81%A8%E3%81%8A%E5%AC%A2%E6%A7%98%E5%88%91%E4%BA%8B%E3%81%AE%E6%B1%A0%E8%A2%8B%E4%BA%8B%E4%BB%B6%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%EF%BD%9E%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "狗鹫 潦倒侦探与大小姐的池袋事件簿",
+   "イワシがつちからはえてくるんだ"
+  ]
+ },
+ {
+  "name": "未然探偵 The Protea Cases",
+  "nameTbl": "未然探偵 The Protea Cases（NS）",
+  "brand": "orange inc.",
+  "publisher": "orange inc.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2022-07-28",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v37108",
+  "vndbRelease": "r93721",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/orange inc._未然探偵 The Protea Cases（NS）.jpg",
+  "brands": [
+   "orange inc."
+  ],
+  "publishers": [
+   "orange inc."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%9C%AA%E7%84%B6%E6%8E%A2%E5%81%B5%20The%20Protea%20Cases%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Mizen Tantei: The Protea Cases"
+  ]
+ },
+ {
+  "name": "Under the Moon ～つきいろ絵本～",
+  "nameTbl": "Under the Moon ～つきいろ絵本～（PC）",
+  "brand": "Sugar Beans",
+  "publisher": "Sugar Beans",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2007-08-24",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v1283",
+  "vndbRelease": "r2404",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Sugar Beans_Under the Moon ～つきいろ絵本～（PC）.jpg",
+  "brands": [
+   "Sugar Beans"
+  ],
+  "publishers": [
+   "Sugar Beans"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DUnder%20the%20Moon%20%EF%BD%9E%E3%81%A4%E3%81%8D%E3%81%84%E3%82%8D%E7%B5%B5%E6%9C%AC%EF%BD%9E%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Under the Moon ~Tsukiiro Ehon~",
+   "Under the Moon ～月色繪本～",
+   "Under The Moon"
+  ]
+ },
+ {
+  "name": "Under the Moon",
+  "nameTbl": "Under the Moon（PC）",
+  "brand": "Sugar Beans",
+  "publisher": "Sugar Beans",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2006-12-15",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v1282",
+  "vndbRelease": "r2402",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Sugar Beans_Under the Moon（PC）.jpg",
+  "brands": [
+   "Sugar Beans"
+  ],
+  "publishers": [
+   "Sugar Beans"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DUnder%20the%20Moon%5B20261128%5D.zip"
+   }
+  ]
+ },
+ {
+  "name": "お姫様だってXXXしたい！！ -Horny magical princess-",
+  "nameTbl": "お姫様だってXXXしたい！！ -Horny magical princess-（PC）",
+  "brand": "Kalmia8",
+  "publisher": "Kalmia8",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2018-03-30",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v21901",
+  "vndbRelease": "r53684",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kalmia8_お姫様だってXXXしたい！！ -Horny magical princess-（PC）.jpg",
+  "brands": [
+   "Kalmia8"
+  ],
+  "publishers": [
+   "Kalmia8"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%81%8A%E5%A7%AB%E6%A7%98%E3%81%A0%E3%81%A3%E3%81%A6XXX%E3%81%97%E3%81%9F%E3%81%84%EF%BC%81%EF%BC%81%20-Horny%20magical%20princess-%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Ohime-sama datte XXX Shitai!! -Horny Magical Princess-",
+   "Fxxx Me Royally!! Horny Magical Princess"
+  ]
+ },
+ {
+  "name": "ぴゅあらばフレーバー ～始まりの場所～",
+  "nameTbl": "ぴゅあらばフレーバー ～始まりの場所～（PC）",
+  "brand": "TiramisuVilla",
+  "publisher": "TiramisuVilla",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2005-11-25",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v2625",
+  "vndbRelease": "r5158",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/TiramisuVilla_ぴゅあらばフレーバー ～始まりの場所～（PC）.jpg",
+  "brands": [
+   "TiramisuVilla"
+  ],
+  "publishers": [
+   "TiramisuVilla"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%81%B4%E3%82%85%E3%81%82%E3%82%89%E3%81%B0%E3%83%95%E3%83%AC%E3%83%BC%E3%83%90%E3%83%BC%20%EF%BD%9E%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%AE%E5%A0%B4%E6%89%80%EF%BD%9E%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Purelover Flavor ~Hajimari no Basho~"
+  ]
+ },
+ {
+  "name": "ゴシックマーダー -運命を変えるアドベンチャー-",
+  "nameTbl": "ゴシックマーダー -運命を変えるアドベンチャー-（PC）",
+  "brand": "orange inc.",
+  "publisher": "orange inc.",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2020-02-13",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v27932",
+  "vndbRelease": "r69550",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/orange inc._ゴシックマーダー -運命を変えるアドベンチャー-（PC）.jpg",
+  "brands": [
+   "orange inc."
+  ],
+  "publishers": [
+   "orange inc."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%82%B4%E3%82%B7%E3%83%83%E3%82%AF%E3%83%9E%E3%83%BC%E3%83%80%E3%83%BC%20-%E9%81%8B%E5%91%BD%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC-%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Gothic Murder -Unmei o Kaeru Adventure-",
+   "Gothic Murder: Adventure That Changes Destiny"
+  ]
+ },
+ {
+  "name": "ボッチムスメ×プロデュース計画。",
+  "nameTbl": "ボッチムスメ×プロデュース計画。（PC）",
+  "brand": "Kalmia8",
+  "publisher": "Kalmia8",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2016-03-18",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v18690",
+  "vndbRelease": "r44332",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kalmia8_ボッチムスメ×プロデュース計画。（PC）.jpg",
+  "brands": [
+   "Kalmia8"
+  ],
+  "publishers": [
+   "Kalmia8"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%9C%E3%83%83%E3%83%81%E3%83%A0%E3%82%B9%E3%83%A1%C3%97%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E8%A8%88%E7%94%BB%E3%80%82%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Bocchi Musume x Produce Keikaku.",
+   "Fashioning Little Miss Lonesome",
+   "孤僻少女改造计划"
+  ]
+ },
+ {
+  "name": "参千世界遊戯 ～MultiUniverse Myself～",
+  "nameTbl": "参千世界遊戯 ～MultiUniverse Myself～（PC）",
+  "brand": "girls★dynamics",
+  "publisher": "girls★dynamics",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2013-12-27",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v12096",
+  "vndbRelease": "r25501",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/girls★dynamics_参千世界遊戯 ～MultiUniverse Myself～（PC）.jpg",
+  "brands": [
+   "girls★dynamics"
+  ],
+  "publishers": [
+   "girls★dynamics"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%8F%82%E5%8D%83%E4%B8%96%E7%95%8C%E9%81%8A%E6%88%AF%20%EF%BD%9EMultiUniverse%20Myself%EF%BD%9E%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Sanzen Sekai Yuugi ~MultiUniverse Myself~"
+  ]
+ },
+ {
+  "name": "少女首領の推理領域 -黄金島の密約-",
+  "nameTbl": "少女首領の推理領域 -黄金島の密約-（PC）",
+  "brand": "orange inc.",
+  "publisher": "orange inc.",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2021-06-23",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v31423",
+  "vndbRelease": "r80649",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/orange inc._少女首領の推理領域 -黄金島の密約-（PC）.jpg",
+  "brands": [
+   "orange inc."
+  ],
+  "publishers": [
+   "orange inc."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%B0%91%E5%A5%B3%E9%A6%96%E9%A0%98%E3%81%AE%E6%8E%A8%E7%90%86%E9%A0%98%E5%9F%9F%20-%E9%BB%84%E9%87%91%E5%B3%B6%E3%81%AE%E5%AF%86%E7%B4%84-%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Shoujo Shuryou no Suiri Ryouiki -Kogane Shima no Mitsuyaku-"
+  ]
+ },
+ {
+  "name": "桜哉",
+  "nameTbl": "桜哉（PC）",
+  "brand": "TetraScope",
+  "publisher": "TetraScope",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2013-01-18",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v13035",
+  "vndbRelease": "r27983",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/TetraScope_桜哉（PC）.jpg",
+  "brands": [
+   "TetraScope"
+  ],
+  "publishers": [
+   "TetraScope"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%A1%9C%E5%93%89%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Sakuya",
+   "樱（春之幻想）",
+   "春の幻想",
+   "Sakura Fubuki",
+   "Sakula小舞(虚拟UP主)",
+   "Sakura Day's",
+   "Sakura Miko 2nd Live \"Blooming Parade!!",
+   "Sakuraful March"
+  ]
+ },
+ {
+  "name": "水杜の都(18禁版)",
+  "nameTbl": "水杜の都(18禁版)（PC）",
+  "brand": "Mousouko",
+  "publisher": "Mousouko",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2010-08-13",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v38218",
+  "vndbRelease": "r95707",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Mousouko_水杜の都(18禁版)（PC）.jpg",
+  "brands": [
+   "Mousouko"
+  ],
+  "publishers": [
+   "Mousouko"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%B0%B4%E6%9D%9C%E3%81%AE%E9%83%BD%2818%E7%A6%81%E7%89%88%29%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Mizumori no Miyako"
+  ]
+ },
+ {
+  "name": "神サマなんて呼んでない！",
+  "nameTbl": "神サマなんて呼んでない！（PC）",
+  "brand": "Kalmia8",
+  "publisher": "Kalmia8",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2017-02-24",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v19886",
+  "vndbRelease": "r47625",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kalmia8_神サマなんて呼んでない！（PC）.jpg",
+  "brands": [
+   "Kalmia8"
+  ],
+  "publishers": [
+   "Kalmia8"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E7%A5%9E%E3%82%B5%E3%83%9E%E3%81%AA%E3%82%93%E3%81%A6%E5%91%BC%E3%82%93%E3%81%A7%E3%81%AA%E3%81%84%EF%BC%81%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Kami-sama Nante Yondenai!",
+   "才没有呼唤神明大人！"
+  ]
+ },
+ {
+  "name": "魔女の遺言(18禁版)",
+  "nameTbl": "魔女の遺言(18禁版)（PC）",
+  "brand": "Mousouko",
+  "publisher": "Mousouko",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2005-05-13",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v26058",
+  "vndbRelease": "r64520",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Mousouko_魔女の遺言(18禁版)（PC）.jpg",
+  "brands": [
+   "Mousouko"
+  ],
+  "publishers": [
+   "Mousouko"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%AD%94%E5%A5%B3%E3%81%AE%E9%81%BA%E8%A8%80%2818%E7%A6%81%E7%89%88%29%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Majo no Yuigon"
+  ]
+ },
+ {
+  "name": "鳥籠のマリアージュ",
+  "nameTbl": "鳥籠のマリアージュ（PC）",
+  "brand": "Kalmia8",
+  "publisher": "Kalmia8",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2014-04-25",
+  "transDate": "2026-11-28",
+  "vndb": "https://vndb.org/v13849",
+  "vndbRelease": "r30118",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kalmia8_鳥籠のマリアージュ（PC）.jpg",
+  "brands": [
+   "Kalmia8"
+  ],
+  "publishers": [
+   "Kalmia8"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%B3%A5%E7%B1%A0%E3%81%AE%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%BC%E3%82%B8%E3%83%A5%5B20261128%5D.zip"
+   }
+  ],
+  "alias": [
+   "Torikago no Marriage",
+   "鸟笼婚姻"
   ]
  }
 ]
