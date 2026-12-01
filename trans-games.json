@@ -4666,12 +4666,13 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2016-05-26",
-  "transDate": "2026-11-28",
+  "transDate": "2026-12-01",
   "vndb": "https://vndb.org/v18159",
   "vndbRelease": "r42130",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Otomate_鏡界の白雪（PSV）.jpg",
   "brands": [
@@ -4689,6 +4690,10 @@
    {
     "d": "2026-11-28",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-01",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -4696,6 +4701,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E9%8F%A1%E7%95%8C%E3%81%AE%E7%99%BD%E9%9B%AA%5B20261128%5D.zip",
     "d": "2026-11-28"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Zzq85tL",
+    "d": "2026-12-01"
    }
   ],
   "alias": [
@@ -14669,12 +14679,13 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-06-29",
-  "transDate": "2026-10-18",
+  "transDate": "2026-12-01",
   "vndb": "https://vndb.org/v18295",
   "vndbRelease": "r49903",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Operetta_罪喰い ～千の呪い、千の祈り～ for V（PSV）.jpg",
   "brands": [
@@ -14683,10 +14694,27 @@
   "publishers": [
    "Dramatic Create"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-01",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E7%BD%AA%E5%96%B0%E3%81%84%20%EF%BD%9E%E5%8D%83%E3%81%AE%E5%91%AA%E3%81%84%E3%80%81%E5%8D%83%E3%81%AE%E7%A5%88%E3%82%8A%EF%BD%9E%20for%20V%5B20261018%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E7%BD%AA%E5%96%B0%E3%81%84%20%EF%BD%9E%E5%8D%83%E3%81%AE%E5%91%AA%E3%81%84%E3%80%81%E5%8D%83%E3%81%AE%E7%A5%88%E3%82%8A%EF%BD%9E%20for%20V%5B20261018%5D.zip",
+    "d": "2026-10-18"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/YPLE5sA",
+    "d": "2026-12-01"
    }
   ],
   "alias": [
