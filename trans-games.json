@@ -4608,12 +4608,13 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2016-05-19",
-  "transDate": "2026-10-27",
+  "transDate": "2026-12-02",
   "vndb": "https://vndb.org/v17640",
   "vndbRelease": "r40496",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Otomate_ピリオドキューブ ～鳥籠のアマデウス～（PSV）.jpg",
   "brands": [
@@ -4627,6 +4628,10 @@
    {
     "d": "2026-10-27",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -4634,6 +4639,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E3%83%94%E3%83%AA%E3%82%AA%E3%83%89%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%20%EF%BD%9E%E9%B3%A5%E7%B1%A0%E3%81%AE%E3%82%A2%E3%83%9E%E3%83%87%E3%82%A6%E3%82%B9%EF%BD%9E%5B20261027%5D.zip",
     "d": "2026-10-27"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/E674LTb",
+    "d": "2026-12-02"
    }
   ],
   "alias": [
@@ -18953,12 +18963,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-06-25",
-  "transDate": "2026-10-24",
+  "transDate": "2026-12-02",
   "vndb": "https://vndb.org/v17853",
   "vndbRelease": "r146473",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/honeybee black_Blackish House ←sideZ -Retour-（NS）.jpg",
   "brands": [
@@ -18968,10 +18979,27 @@
    "Arithmetic Inc.",
    "Edia Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-24",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBlackish%20House%20%E2%86%90sideZ%20-Retour-%5B20261024%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBlackish%20House%20%E2%86%90sideZ%20-Retour-%5B20261024%5D.zip",
+    "d": "2026-10-24"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/lAaDdtL",
+    "d": "2026-12-02"
    }
   ],
   "alias": [
