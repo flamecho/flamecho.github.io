@@ -13164,12 +13164,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-07-09",
-  "transDate": "2026-10-16",
+  "transDate": "2026-12-02",
   "vndb": "https://vndb.org/v54934",
   "vndbRelease": "r132400",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Otomate_CRAZY CHA!N -エルピスの鎖-（NS）.jpg",
   "brands": [
@@ -13195,6 +13196,10 @@
    {
     "d": "2026-11-03",
     "ev": "校对by加盐"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -13208,6 +13213,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DCRAZY%20CHA%21N%20-%E3%82%A8%E3%83%AB%E3%83%94%E3%82%B9%E3%81%AE%E9%8E%96-%5B20261016%5D.zip",
     "d": "2026-10-16"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Ad6kvSB",
+    "d": "2026-12-02"
    }
   ],
   "alias": [
