@@ -576,12 +576,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-01-22",
-  "transDate": "2026-09-15",
+  "transDate": "2026-12-02",
   "vndb": "https://vndb.org/v51912",
   "vndbRelease": "r125548",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/LicoBiTs_UN_LOGICAL（NS）.jpg",
   "brands": [
@@ -591,10 +592,27 @@
    "BROCCOLI Co., Ltd."
   ],
   "note": "含 DLC：After Episode Collection Vol.1、After Episode Collection Vol.2。",
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-09-15",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DUNLOGICAL%5B20260915%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DUNLOGICAL%5B20260915%5D.zip",
+    "d": "2026-09-15"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/ka2oDsB",
+    "d": "2026-12-02"
    }
   ],
   "alias": [
@@ -6159,7 +6177,7 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2015-11-26",
-  "transDate": "2026-11-25",
+  "transDate": "2026-12-02",
   "vndb": "https://vndb.org/v15118",
   "vndbRelease": "r33613",
   "lang": "JP",
@@ -6187,6 +6205,10 @@
    {
     "d": "2026-11-25",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "修补丁bug"
    }
   ],
   "dls": [
@@ -6197,8 +6219,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/5LXGZfl",
-    "d": "2026-11-25"
+    "u": "https://pan.huang1111.cn/s/w4eA5iK",
+    "d": "2026-12-02"
    }
   ],
   "alias": [
