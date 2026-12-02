@@ -18930,12 +18930,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-10-09",
-  "transDate": "2026-10-24",
+  "transDate": "2026-12-02",
   "vndb": "https://vndb.org/v17853",
   "vndbRelease": "r133886",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/honeybee black_Blackish House sideA→ -Retour-（NS）.jpg",
   "brands": [
@@ -18945,10 +18946,27 @@
    "Arithmetic Inc.",
    "Edia Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-24",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBlackish%20House%20sideA%E2%86%92%20-Retour-%5B20261024%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBlackish%20House%20sideA%E2%86%92%20-Retour-%5B20261024%5D.zip",
+    "d": "2026-10-24"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/gwgDztQ",
+    "d": "2026-12-02"
    }
   ],
   "alias": [
