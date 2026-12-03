@@ -4608,7 +4608,7 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2016-05-19",
-  "transDate": "2026-12-02",
+  "transDate": "2026-12-03",
   "vndb": "https://vndb.org/v17640",
   "vndbRelease": "r40496",
   "lang": "JP",
@@ -4632,6 +4632,10 @@
    {
     "d": "2026-12-02",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-03",
+    "ev": "补丁更换字体"
    }
   ],
   "dls": [
@@ -4642,8 +4646,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/E674LTb",
-    "d": "2026-12-02"
+    "u": "https://pan.huang1111.cn/s/8xQjBtQ",
+    "d": "2026-12-03"
    }
   ],
   "alias": [
