@@ -627,7 +627,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-09-17",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-04",
   "vndb": "https://vndb.org/v58562",
   "vndbRelease": "r140100",
   "lang": "JP",
@@ -651,6 +651,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-04",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -661,8 +665,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/d8kzqIV",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/gwg4QuQ",
+    "d": "2026-12-04"
    }
   ],
   "alias": [
@@ -6159,7 +6163,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-10-01",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-04",
   "vndb": "https://vndb.org/v59313",
   "vndbRelease": "r141801",
   "lang": "JP",
@@ -6184,6 +6188,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-04",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -6194,8 +6202,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/2EvNXhN",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/ZzqQ2uL",
+    "d": "2026-12-04"
    }
   ],
   "alias": [
@@ -7873,12 +7881,13 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2015-11-19",
-  "transDate": "2026-10-24",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v4719",
   "vndbRelease": "r40357",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Red Entertainment Corporation_スカーレッドライダーゼクス Rev.（PSV）.jpg",
   "brands": [
@@ -7896,6 +7905,10 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -7903,6 +7916,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%BC%E3%82%AF%E3%82%B9%20Rev%5B20261024%5D.zip",
     "d": "2026-10-24"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/yA5Lqt6",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -9186,12 +9204,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-07-16",
-  "transDate": "2026-11-26",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v47770",
   "vndbRelease": "r114762",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/AmuLit_sins of KALEIDO 塔巡りし因果の魔女（NS）.jpg",
   "brands": [
@@ -9209,6 +9228,10 @@
    {
     "d": "2026-11-26",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -9216,6 +9239,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5Dsins%20of%20KALEIDO%20%E5%A1%94%E5%B7%A1%E3%82%8A%E3%81%97%E5%9B%A0%E6%9E%9C%E3%81%AE%E9%AD%94%E5%A5%B3%5B20261126%5D.zip",
     "d": "2026-11-26"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/1BQ5BIv",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -13282,7 +13310,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-01-29",
-  "transDate": "2026-11-23",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v10419",
   "vndbRelease": "r141740",
   "lang": "JP",
@@ -13307,6 +13335,10 @@
    {
     "d": "2026-11-23",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -13317,8 +13349,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Pa6jdcm",
-    "d": "2026-11-23"
+    "u": "https://pan.huang1111.cn/s/xPbGjfV",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
