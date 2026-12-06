@@ -3268,7 +3268,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-03-21",
-  "transDate": "2026-11-24",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v47740",
   "vndbRelease": "r114698",
   "lang": "JP",
@@ -3292,6 +3292,10 @@
    {
     "d": "2026-11-24",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -3302,8 +3306,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/qeg9jC3",
-    "d": "2026-11-24"
+    "u": "https://pan.huang1111.cn/s/NBknQH1",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -4112,12 +4116,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-04-19",
-  "transDate": "2026-11-28",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v8091",
   "vndbRelease": "r16326",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Sanctuary_雅恋 ～MIYAKO～ あわゆきのうたげ（PSP）.jpg",
   "brands": [
@@ -4137,6 +4142,10 @@
    {
     "d": "2026-11-28",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -4144,6 +4153,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%9B%85%E6%81%8B%EF%BD%9EMIYAKO%EF%BD%9E%20%E3%81%82%E3%82%8F%E3%82%86%E3%81%8D%E3%81%AE%E3%81%86%E3%81%9F%E3%81%92%5B20261128%5D.zip",
     "d": "2026-11-28"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Gd8lKiW",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -5077,7 +5091,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-05-30",
-  "transDate": "2026-11-24",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v4540",
   "vndbRelease": "r59483",
   "lang": "JP",
@@ -5106,6 +5120,10 @@
    {
     "d": "2026-11-24",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5122,8 +5140,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/bdyPbHY",
-    "d": "2026-11-24"
+    "u": "https://pan.huang1111.cn/s/7k5ZETg",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -5514,7 +5532,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-05-23",
-  "transDate": "2026-11-24",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v18833",
   "vndbRelease": "r114241",
   "lang": "JP",
@@ -5539,6 +5557,10 @@
    {
     "d": "2026-11-24",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5549,8 +5571,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/4BR8oTg",
-    "d": "2026-11-24"
+    "u": "https://pan.huang1111.cn/s/lAaKZsL",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -8167,12 +8189,13 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-08-31",
-  "transDate": "2026-10-22",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v11312",
   "vndbRelease": "r53279",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Rejet Co., Ltd._TOKYOヤマノテBOYS for V FAN DISC（PSV）.jpg",
   "brands": [
@@ -8190,6 +8213,10 @@
    {
     "d": "2026-10-22",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -8197,6 +8224,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DTOKYO%E3%83%A4%E3%83%9E%E3%83%8E%E3%83%86BOYS%20for%20V%20FAN%20DISC%5B20261022%5D.zip",
     "d": "2026-10-22"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Kn959FY",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -13790,7 +13822,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-07-23",
-  "transDate": "2026-11-25",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v1341",
   "vndbRelease": "r163779",
   "lang": "JP",
@@ -13814,6 +13846,10 @@
    {
     "d": "2026-11-25",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-05",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -13824,8 +13860,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Q1z3gcm",
-    "d": "2026-11-25"
+    "u": "https://pan.huang1111.cn/s/8xQgqUQ",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -18023,12 +18059,13 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-06-22",
-  "transDate": "2026-10-22",
+  "transDate": "2026-12-05",
   "vndb": "https://vndb.org/v7203",
   "vndbRelease": "r50028",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Rejet Co., Ltd._TOKYOヤマノテBOYS for V MAIN DISC（PSV）.jpg",
   "brands": [
@@ -18037,10 +18074,23 @@
   "publishers": [
    "Rejet Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-05",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DTOKYO%E3%83%A4%E3%83%9E%E3%83%8E%E3%83%86BOYS%20for%20V%20MAIN%20DISC%5B20261022%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DTOKYO%E3%83%A4%E3%83%9E%E3%83%8E%E3%83%86BOYS%20for%20V%20MAIN%20DISC%5B20261022%5D.zip",
+    "d": "2026-10-22"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Lkx4eF6",
+    "d": "2026-12-05"
    }
   ],
   "alias": [
