@@ -436,7 +436,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2022-01-27",
-  "transDate": "2026-11-25",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v10273",
   "vndbRelease": "r86739",
   "lang": "JP",
@@ -461,6 +461,10 @@
    {
     "d": "2026-11-25",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -471,8 +475,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Ad6gESB",
-    "d": "2026-11-25"
+    "u": "https://pan.huang1111.cn/s/qegQAh3",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -839,7 +843,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-11-20",
-  "transDate": "2026-11-24",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v28405",
   "vndbRelease": "r137966",
   "lang": "JP",
@@ -863,6 +867,10 @@
    {
     "d": "2026-11-24",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -873,8 +881,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/mVxPlh1",
-    "d": "2026-11-24"
+    "u": "https://pan.huang1111.cn/s/Oq8WlTL",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -3025,7 +3033,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-02-22",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v22311",
   "vndbRelease": "r119420",
   "lang": "JP",
@@ -3045,6 +3053,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -3055,8 +3067,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/WqzRoI3",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/BvGkjU6",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -5247,7 +5259,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2020-08-27",
-  "transDate": "2026-11-27",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v12751",
   "vndbRelease": "r72054",
   "lang": "JP",
@@ -5271,6 +5283,10 @@
    {
     "d": "2026-11-27",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5281,8 +5297,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Gd8m6iW",
-    "d": "2026-11-27"
+    "u": "https://pan.huang1111.cn/s/w4eQkTK",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -5413,7 +5429,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2023-04-13",
-  "transDate": "2026-11-24",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v14917",
   "vndbRelease": "r95391",
   "lang": "JP",
@@ -5437,6 +5453,10 @@
    {
     "d": "2026-11-24",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5447,8 +5467,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Oq8BNfL",
-    "d": "2026-11-24"
+    "u": "https://pan.huang1111.cn/s/ka2QoFB",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -5842,7 +5862,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-06-05",
-  "transDate": "2026-11-25",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v18161",
   "vndbRelease": "r122810",
   "lang": "JP",
@@ -5866,6 +5886,10 @@
    {
     "d": "2026-11-25",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5876,8 +5900,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/38eEzCm",
-    "d": "2026-11-25"
+    "u": "https://pan.huang1111.cn/s/MnNbohx",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -9236,12 +9260,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-07-16",
-  "transDate": "2026-11-26",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v47770",
   "vndbRelease": "r114762",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/AmuLit_sins of KALEIDO 塔巡りし因果の魔女（NS）.jpg",
   "brands": [
@@ -9250,7 +9275,6 @@
   "publishers": [
    "Voltage Inc."
   ],
-  "note": "补丁修bug中。",
   "retrans": true,
   "history": [
    {
@@ -9260,6 +9284,10 @@
    {
     "d": "2026-11-26",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁修bug"
    }
   ],
   "dls": [
@@ -9267,6 +9295,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5Dsins%20of%20KALEIDO%20%E5%A1%94%E5%B7%A1%E3%82%8A%E3%81%97%E5%9B%A0%E6%9E%9C%E3%81%AE%E9%AD%94%E5%A5%B3%5B20261126%5D.zip",
     "d": "2026-11-26"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/38ewOCm",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
