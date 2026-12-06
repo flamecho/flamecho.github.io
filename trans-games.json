@@ -4170,6 +4170,11 @@
     "t": "补丁",
     "u": "https://pan.huang1111.cn/s/Gd8lKiW",
     "d": "2026-12-05"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/4BR44ig",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -4429,6 +4434,11 @@
     "t": "补丁",
     "u": "https://pan.huang1111.cn/s/Ad6j4SB",
     "d": "2026-12-03"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/5LXbwfl",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -8945,7 +8955,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2023-11-23",
-  "transDate": "2026-11-27",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v11469",
   "vndbRelease": "r106195",
   "lang": "JP",
@@ -8969,6 +8979,10 @@
    {
     "d": "2026-11-27",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -8979,8 +8993,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/v5V9kHE",
-    "d": "2026-11-27"
+    "u": "https://pan.huang1111.cn/s/Oq8jlhL",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -8995,7 +9009,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-07-11",
-  "transDate": "2026-11-27",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v12928",
   "vndbRelease": "r114760",
   "lang": "JP",
@@ -9019,6 +9033,10 @@
    {
     "d": "2026-11-27",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -9029,8 +9047,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/exNRafg",
-    "d": "2026-11-27"
+    "u": "https://pan.huang1111.cn/s/38e5OTm",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -14321,12 +14339,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-06-27",
-  "transDate": "2026-10-18",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23772",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～地の章～（PSP）.jpg",
   "brands": [
@@ -14335,10 +14354,32 @@
   "publishers": [
    "Plan Peace"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E5%9C%B0%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E5%9C%B0%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
+    "d": "2026-10-18"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/exNBZtg",
+    "d": "2026-12-06"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/v5V4gUE",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
