@@ -9251,6 +9251,7 @@
   "publishers": [
    "Voltage Inc."
   ],
+  "note": "补丁修bug中。",
   "retrans": true,
   "history": [
    {
@@ -9274,7 +9275,7 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/1BQ5BIv",
+    "u": "",
     "d": "2026-12-05"
    }
   ],
