@@ -19215,7 +19215,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-10-09",
-  "transDate": "2026-12-02",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v17853",
   "vndbRelease": "r133886",
   "lang": "JP",
@@ -19240,13 +19240,17 @@
    {
     "d": "2026-12-02",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "改预翻译串行"
    }
   ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBlackish%20House%20sideA%E2%86%92%20-Retour-%5B20261024%5D.zip",
-    "d": "2026-10-24"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBlackish%20House%20sideA%E2%86%92%20-Retour-%5B20261207%5D.zip",
+    "d": "2026-12-07"
    },
    {
     "t": "补丁",
