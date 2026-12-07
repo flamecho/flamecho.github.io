@@ -30496,7 +30496,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-08-29",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v16051",
   "vndbRelease": "r64911",
   "lang": "JP",
@@ -30520,6 +30520,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30530,8 +30534,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/MnNqLhx",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/MnNQVix",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30550,7 +30554,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-08-29",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v16051",
   "vndbRelease": "r64912",
   "lang": "JP",
@@ -30574,6 +30578,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30584,8 +30592,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/BvGzNU6",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/ka2PWUB",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30803,7 +30811,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-08-27",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v22762",
   "vndbRelease": "r163610",
   "lang": "JP",
@@ -30827,6 +30835,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30837,8 +30849,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/lAawKuL",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/9dQn7Sd",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30855,7 +30867,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-09-22",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v22762",
   "vndbRelease": "r142211",
   "lang": "JP",
@@ -30879,6 +30891,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30889,8 +30905,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/NBkjAf1",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/w4e77CK",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30907,7 +30923,7 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-04-24",
-  "transDate": "2026-11-22",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v22762",
   "vndbRelease": "r162421",
   "lang": "JP",
@@ -30931,6 +30947,10 @@
    {
     "d": "2026-11-22",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30941,8 +30961,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/E67BXSb",
-    "d": "2026-11-22"
+    "u": "https://pan.huang1111.cn/s/Q1zANtm",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -31719,12 +31739,13 @@
   "plat": "PC",
   "orient": "其他",
   "release": "2026-06-01",
-  "transDate": "2026-11-19",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v20567",
   "vndbRelease": "r129715",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Komugibatake_冠を持つ神の手（PC）.jpg",
   "brands": [
@@ -31733,10 +31754,27 @@
   "publishers": [
    "Komugibatake"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-11-19",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%86%A0%E3%82%92%E6%8C%81%E3%81%A4%E7%A5%9E%E3%81%AE%E6%89%8B%5B20261119%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%86%A0%E3%82%92%E6%8C%81%E3%81%A4%E7%A5%9E%E3%81%AE%E6%89%8B%5B20261119%5D.zip",
+    "d": "2026-11-19"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/znMEQHM",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
