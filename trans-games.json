@@ -7995,12 +7995,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-04-26",
-  "transDate": "2026-10-24",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v8440",
   "vndbRelease": "r17188",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Red Entertainment Corporation_スカーレッドライダーゼクス STARDUST LOVERS（PSP）.jpg",
   "brands": [
@@ -8018,6 +8019,10 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -8025,6 +8030,16 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%BC%E3%82%AF%E3%82%B9%20STARDUST%20LOVERS%5B20261024%5D.zip",
     "d": "2026-10-24"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/nKqAbim",
+    "d": "2026-12-06"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/DmVPbU4",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -9378,12 +9393,13 @@
   "plat": "PC",
   "orient": "乙女向",
   "release": "2009-07-24",
-  "transDate": "2026-11-19",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v1706",
   "vndbRelease": "r3344",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Mio_蒼天の彼方（PC）.jpg",
   "brands": [
@@ -9401,6 +9417,10 @@
    {
     "d": "2026-11-19",
     "ev": "重新翻译"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -9408,6 +9428,11 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%92%BC%E5%A4%A9%E3%81%AE%E5%BD%BC%E6%96%B9%5B20261119%5D.zip",
     "d": "2026-11-19"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/8xQ6bcQ",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -14428,12 +14453,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-12-20",
-  "transDate": "2026-10-18",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23769",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～火の章～（PSP）.jpg",
   "brands": [
@@ -14442,10 +14468,32 @@
   "publishers": [
    "Plan Peace"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E7%81%AB%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E7%81%AB%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
+    "d": "2026-10-18"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/LkxAKu6",
+    "d": "2026-12-07"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/X1qoLCl",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -14462,12 +14510,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-02-28",
-  "transDate": "2026-10-18",
+  "transDate": "2026-12-06",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23771",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～風の章～（PSP）.jpg",
   "brands": [
@@ -14476,10 +14525,32 @@
   "publishers": [
    "Plan Peace"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-06",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E9%A2%A8%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E9%A2%A8%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
+    "d": "2026-10-18"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Gd8zaiW",
+    "d": "2026-12-06"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/6aeo7HN",
+    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -18030,12 +18101,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2011-04-07",
-  "transDate": "2026-10-22",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v1739",
   "vndbRelease": "r13524",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/SPICA_ガーネット・クレイドル ポータブル ～鍵の姫巫女～（PSP）.jpg",
   "brands": [
@@ -18045,10 +18117,32 @@
    "Idea Factory Co., Ltd.",
    "Otomate"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%AC%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%BB%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%89%E3%83%AB%20%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%20%EF%BD%9E%E9%8D%B5%E3%81%AE%E5%A7%AB%E5%B7%AB%E5%A5%B3%EF%BD%9E%5B20261022%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%AC%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%BB%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%89%E3%83%AB%20%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%20%EF%BD%9E%E9%8D%B5%E3%81%AE%E5%A7%AB%E5%B7%AB%E5%A5%B3%EF%BD%9E%5B20261022%5D.zip",
+    "d": "2026-10-22"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/Kn9bVsY",
+    "d": "2026-12-07"
+   },
+   {
+    "t": "汉化版",
+    "u": "https://pan.huang1111.cn/s/o2XWPC8",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
