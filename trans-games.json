@@ -4128,7 +4128,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-04-19",
-  "transDate": "2026-12-05",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v8091",
   "vndbRelease": "r16326",
   "lang": "JP",
@@ -4158,6 +4158,10 @@
    {
     "d": "2026-12-05",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "修正补丁"
    }
   ],
   "dls": [
@@ -4168,8 +4172,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Gd8lKiW",
-    "d": "2026-12-05"
+    "u": "https://pan.huang1111.cn/s/v5VGYTE",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -4388,7 +4392,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2014-04-24",
-  "transDate": "2026-12-03",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v12940",
   "vndbRelease": "r29091",
   "lang": "JP",
@@ -4417,6 +4421,10 @@
    {
     "d": "2026-12-03",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "修正补丁"
    }
   ],
   "dls": [
@@ -4427,8 +4435,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Ad6j4SB",
-    "d": "2026-12-03"
+    "u": "https://pan.huang1111.cn/s/exNj5tg",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -14282,12 +14290,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-12-26",
-  "transDate": "2026-10-18",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v12436",
   "vndbRelease": "r26455",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Otomate_Jewelic Nightmare（PSP）.jpg",
   "brands": [
@@ -14296,10 +14305,27 @@
   "publishers": [
    "Idea Factory Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DJewelic%20Nightmare%5B20261018%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DJewelic%20Nightmare%5B20261018%5D.zip",
+    "d": "2026-10-18"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/5LX8BIl",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -14400,12 +14426,13 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-04-27",
-  "transDate": "2026-10-18",
+  "transDate": "2026-12-07",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23770",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁 · 未测试"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～水の章～（PSP）.jpg",
   "brands": [
@@ -14414,10 +14441,27 @@
   "publishers": [
    "Plan Peace"
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-10-18",
+    "ev": "新增预翻译"
+   },
+   {
+    "d": "2026-12-07",
+    "ev": "新增补丁"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E6%B0%B4%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E6%B0%B4%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
+    "d": "2026-10-18"
+   },
+   {
+    "t": "补丁",
+    "u": "https://pan.huang1111.cn/s/4BRERCg",
+    "d": "2026-12-07"
    }
   ],
   "alias": [
