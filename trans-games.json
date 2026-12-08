@@ -31108,13 +31108,12 @@
   "plat": "PC",
   "orient": "其他",
   "release": "2026-06-01",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v20567",
   "vndbRelease": "r129715",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Komugibatake_冠を持つ神の手（PC）.jpg",
   "brands": [
@@ -31128,10 +31127,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -31139,11 +31134,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%86%A0%E3%82%92%E6%8C%81%E3%81%A4%E7%A5%9E%E3%81%AE%E6%89%8B%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E8%A1%A5%E4%B8%81/PC/%5BPC-JP%5D%E5%86%A0%E3%82%92%E6%8C%81%E3%81%A4%E7%A5%9E%E3%81%AE%E6%89%8B%5B20261207%5D.zip",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
