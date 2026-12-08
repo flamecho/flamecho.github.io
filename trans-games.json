@@ -436,13 +436,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2022-01-27",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-29",
   "vndb": "https://vndb.org/v10273",
   "vndbRelease": "r86739",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Lantern Rooms_神々の悪戯 Unite Edition（NS）.jpg",
   "brands": [
@@ -457,14 +456,6 @@
    {
     "d": "2026-10-29",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-25",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -472,11 +463,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E7%A5%9E%E3%80%85%E3%81%AE%E6%82%AA%E6%88%AF%20Unite%20Edition%5B20261029%5D.zip",
     "d": "2026-10-29"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/qegQAh3",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -819,13 +805,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-11-20",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-28",
   "vndb": "https://vndb.org/v28405",
   "vndbRelease": "r137966",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Daisy2_闇色の魔珠（NS）.jpg",
   "brands": [
@@ -839,14 +824,6 @@
    {
     "d": "2026-10-28",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-24",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -854,11 +831,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E9%97%87%E8%89%B2%E3%81%AE%E9%AD%94%E7%8F%A0%5B20261028%5D.zip",
     "d": "2026-10-28"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Oq8WlTL",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -3010,13 +2982,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-02-22",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v22311",
   "vndbRelease": "r119420",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Matatabi_神凪ノ杜 五月雨綴り（NS）.jpg",
   "brands": [
@@ -3026,26 +2997,11 @@
    "Matatabi"
   ],
   "retrans": true,
-  "history": [
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
-   }
-  ],
   "dls": [
    {
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E7%A5%9E%E5%87%AA%E3%83%8E%E6%9D%9C%20%E4%BA%94%E6%9C%88%E9%9B%A8%E7%B6%B4%E3%82%8A%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/BvGkjU6",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -3258,13 +3214,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-03-21",
-  "transDate": "2026-12-05",
+  "transDate": "2026-10-08",
   "vndb": "https://vndb.org/v47740",
   "vndbRelease": "r114698",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/OperaHouse Corporation_悪役令嬢は隣国の王太子に溺愛される（NS）.jpg",
   "brands": [
@@ -3278,14 +3233,6 @@
    {
     "d": "2026-10-08",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-24",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -3293,11 +3240,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2%E3%81%AF%E9%9A%A3%E5%9B%BD%E3%81%AE%E7%8E%8B%E5%A4%AA%E5%AD%90%E3%81%AB%E6%BA%BA%E6%84%9B%E3%81%95%E3%82%8C%E3%82%8B%5B20261008%5D.zip",
     "d": "2026-10-08"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/NBknQH1",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -4091,7 +4033,7 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/bdybqHY",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5D%E9%9B%85%E6%81%8B%20%EF%BD%9EMIYAKO%EF%BD%9E%20%E6%9C%88%E8%A9%A0%E3%81%AE%E5%A4%A2%5B20261203%5D.zip",
     "d": "2026-12-03"
    }
   ],
@@ -4108,13 +4050,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-04-19",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v8091",
   "vndbRelease": "r16326",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Sanctuary_雅恋 ～MIYAKO～ あわゆきのうたげ（PSP）.jpg",
   "brands": [
@@ -4134,14 +4075,6 @@
    {
     "d": "2026-11-28",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "修正补丁"
    }
   ],
   "dls": [
@@ -4149,11 +4082,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%9B%85%E6%81%8B%EF%BD%9EMIYAKO%EF%BD%9E%20%E3%81%82%E3%82%8F%E3%82%86%E3%81%8D%E3%81%AE%E3%81%86%E3%81%9F%E3%81%92%5B20261128%5D.zip",
     "d": "2026-11-28"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/v5VGYTE",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -4372,13 +4300,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2014-04-24",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v12940",
   "vndbRelease": "r29091",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_クロノスタシア（PSP）.jpg",
   "brands": [
@@ -4397,14 +4324,6 @@
    {
     "d": "2026-11-28",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-03",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "修正补丁"
    }
   ],
   "dls": [
@@ -4412,11 +4331,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%AF%E3%83%AD%E3%83%8E%E3%82%B9%E3%82%BF%E3%82%B7%E3%82%A2%5B20261128%5D.zip",
     "d": "2026-11-28"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/exNj5tg",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -4646,13 +4560,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2016-05-19",
-  "transDate": "2026-12-03",
+  "transDate": "2026-10-27",
   "vndb": "https://vndb.org/v17640",
   "vndbRelease": "r40496",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_ピリオドキューブ ～鳥籠のアマデウス～（PSV）.jpg",
   "brands": [
@@ -4666,14 +4579,6 @@
    {
     "d": "2026-10-27",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-02",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-03",
-    "ev": "补丁更换字体"
    }
   ],
   "dls": [
@@ -4681,11 +4586,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E3%83%94%E3%83%AA%E3%82%AA%E3%83%89%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%20%EF%BD%9E%E9%B3%A5%E7%B1%A0%E3%81%AE%E3%82%A2%E3%83%9E%E3%83%87%E3%82%A6%E3%82%B9%EF%BD%9E%5B20261027%5D.zip",
     "d": "2026-10-27"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/8xQjBtQ",
-    "d": "2026-12-03"
    }
   ],
   "alias": [
@@ -4736,13 +4636,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2016-05-26",
-  "transDate": "2026-12-01",
+  "transDate": "2026-11-28",
   "vndb": "https://vndb.org/v18159",
   "vndbRelease": "r42130",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_鏡界の白雪（PSV）.jpg",
   "brands": [
@@ -4760,10 +4659,6 @@
    {
     "d": "2026-11-28",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-01",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -4771,11 +4666,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E9%8F%A1%E7%95%8C%E3%81%AE%E7%99%BD%E9%9B%AA%5B20261128%5D.zip",
     "d": "2026-11-28"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/qeg65f3",
-    "d": "2026-12-01"
    }
   ],
   "alias": [
@@ -5091,13 +4981,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-05-30",
-  "transDate": "2026-12-05",
+  "transDate": "2026-11-03",
   "vndb": "https://vndb.org/v4540",
   "vndbRelease": "r59483",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_猛獣使いと王子様 ～Flower ＆ Snow～ for Nintendo Switch（NS）.jpg",
   "brands": [
@@ -5116,14 +5005,6 @@
    {
     "d": "2026-11-03",
     "ev": "校对by加盐"
-   },
-   {
-    "d": "2026-11-24",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5137,11 +5018,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E7%8C%9B%E7%8D%A3%E4%BD%BF%E3%81%84%E3%81%A8%E7%8E%8B%E5%AD%90%E6%A7%98%20%EF%BD%9EFlower%20%EF%BC%86%20Snow%EF%BD%9E%20for%20Nintendo%20Switch%5B20261025%5D.zip",
     "d": "2026-10-25"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/7k5ZETg",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -5237,13 +5113,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2020-08-27",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-25",
   "vndb": "https://vndb.org/v12751",
   "vndbRelease": "r72054",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_忍び、恋うつつ for Nintendo Switch（NS）.jpg",
   "brands": [
@@ -5257,14 +5132,6 @@
    {
     "d": "2026-10-25",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-27",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5272,11 +5139,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%BF%8D%E3%81%B3%E3%80%81%E6%81%8B%E3%81%86%E3%81%A4%E3%81%A4%20for%20Nintendo%20Switch%5B20261025%5D.zip",
     "d": "2026-10-25"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/w4eQkTK",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -5407,13 +5269,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2023-04-13",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v14917",
   "vndbRelease": "r95391",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_戦場の円舞曲 for Nintendo Switch（NS）.jpg",
   "brands": [
@@ -5427,14 +5288,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-24",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5442,11 +5295,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%88%A6%E5%A0%B4%E3%81%AE%E5%86%86%E8%88%9E%E6%9B%B2%20for%20Nintendo%20Switch%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/ka2QoFB",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -5530,13 +5378,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-05-23",
-  "transDate": "2026-12-05",
+  "transDate": "2026-10-04",
   "vndb": "https://vndb.org/v18833",
   "vndbRelease": "r114241",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Design Factory Co., Ltd._猛獣たちとお姫様 for Nintendo Switch（NS）.jpg",
   "brands": [
@@ -5551,14 +5398,6 @@
    {
     "d": "2026-10-04",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-24",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5566,11 +5405,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E7%8C%9B%E7%8D%A3%E3%81%9F%E3%81%A1%E3%81%A8%E3%81%8A%E5%A7%AB%E6%A7%98%5B20261004%5D.zip",
     "d": "2026-10-04"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/lAaKZsL",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -5840,13 +5674,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-06-05",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v18161",
   "vndbRelease": "r122810",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_数乱digit for Nintendo Switch（NS）.jpg",
   "brands": [
@@ -5860,14 +5693,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-25",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -5875,11 +5700,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%95%B0%E4%B9%B1digit%20For%20Nintendo%20Switch%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/lAaQZHL",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -6229,13 +6049,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2015-11-26",
-  "transDate": "2026-12-02",
+  "transDate": "2026-10-27",
   "vndb": "https://vndb.org/v15118",
   "vndbRelease": "r33613",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Petit Reve_Goes！（PSV）.jpg",
   "brands": [
@@ -6253,14 +6072,6 @@
    {
     "d": "2026-10-27",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-25",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-02",
-    "ev": "修补丁bug"
    }
   ],
   "dls": [
@@ -6268,11 +6079,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DGoes%21%5B20261027%5D.zip",
     "d": "2026-10-27"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/BvGjyc6",
-    "d": "2026-12-02"
    }
   ],
   "alias": [
@@ -7891,13 +7697,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2015-11-19",
-  "transDate": "2026-12-05",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v4719",
   "vndbRelease": "r40357",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Red Entertainment Corporation_スカーレッドライダーゼクス Rev.（PSV）.jpg",
   "brands": [
@@ -7915,10 +7720,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -7926,11 +7727,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%BC%E3%82%AF%E3%82%B9%20Rev%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/yA5Lqt6",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -7949,13 +7745,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-04-26",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v8440",
   "vndbRelease": "r17188",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Red Entertainment Corporation_スカーレッドライダーゼクス STARDUST LOVERS（PSP）.jpg",
   "brands": [
@@ -7973,10 +7768,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -7984,11 +7775,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%BC%E3%82%AF%E3%82%B9%20STARDUST%20LOVERS%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/nKqAbim",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -8187,13 +7973,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-08-31",
-  "transDate": "2026-12-05",
+  "transDate": "2026-10-22",
   "vndb": "https://vndb.org/v11312",
   "vndbRelease": "r53279",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Rejet Co., Ltd._TOKYOヤマノテBOYS for V FAN DISC（PSV）.jpg",
   "brands": [
@@ -8212,10 +7997,6 @@
    {
     "d": "2026-10-22",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -8223,11 +8004,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DTOKYO%E3%83%A4%E3%83%9E%E3%83%8E%E3%83%86BOYS%20for%20V%20FAN%20DISC%5B20261022%5D.zip",
     "d": "2026-10-22"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Kn959FY",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -8243,13 +8019,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2014-12-04",
-  "transDate": "2026-11-27",
+  "transDate": "2026-11-01",
   "vndb": "https://vndb.org/v15448",
   "vndbRelease": "r34580",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_DIABOLIK LOVERS VANDEAD CARNIVAL（PSV）.jpg",
   "brands": [
@@ -8268,10 +8043,6 @@
    {
     "d": "2026-11-01",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-27",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -8279,11 +8050,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DDIABOLIK%20LOVERS%20VANDEAD%20CARNIVAL%5B20261101%5D.zip",
     "d": "2026-11-01"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/mVxPoT1",
-    "d": "2026-11-27"
    }
   ]
  },
@@ -8295,13 +8061,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-02-16",
-  "transDate": "2026-11-30",
+  "transDate": "2026-11-01",
   "vndb": "https://vndb.org/v18945",
   "vndbRelease": "r44912",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_DIABOLIK LOVERS LOST EDEN（PSV）.jpg",
   "brands": [
@@ -8320,10 +8085,6 @@
    {
     "d": "2026-11-01",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-30",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -8331,11 +8092,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DDIABOLIK%20LOVERS%20LOST%20EDEN%5B20261101%5D.zip",
     "d": "2026-11-01"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/MnNl1ix",
-    "d": "2026-11-30"
    }
   ],
   "alias": [
@@ -8491,7 +8247,7 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Gd8gjCW",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5DGARNET%20CRADLE%5B20261125%5D.zip",
     "d": "2026-11-25"
    }
   ],
@@ -8542,7 +8298,7 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/8xQn6cQ",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5DGARNET%20CRADLE%20Sugary%20Sparkle%5B20261125%5D.zip",
     "d": "2026-11-25"
    }
   ],
@@ -8698,13 +8454,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2021-07-22",
-  "transDate": "2026-12-04",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v16460",
   "vndbRelease": "r78139",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Takuyo Co., Ltd._SWEET CLOWN ～午前三時のオカシな道化師～（NS）.jpg",
   "brands": [
@@ -8718,14 +8473,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-26",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-04",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -8733,11 +8480,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DSWEET%20CLOWN%20%EF%BD%9E%E5%8D%88%E5%89%8D%E4%B8%89%E6%99%82%E3%81%AE%E3%82%AA%E3%82%AB%E3%82%B7%E3%81%AA%E9%81%93%E5%8C%96%E5%B8%AB%EF%BD%9E%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Q1zRZim",
-    "d": "2026-12-04"
    }
   ],
   "alias": [
@@ -8822,13 +8564,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2022-07-21",
-  "transDate": "2026-12-04",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v6656",
   "vndbRelease": "r84409",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Takuyo Co., Ltd._死神と少女（NS）.jpg",
   "brands": [
@@ -8842,14 +8583,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-04",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -8857,11 +8590,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%AD%BB%E7%A5%9E%E3%81%A8%E5%B0%91%E5%A5%B3%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/MnNmNix",
-    "d": "2026-12-04"
    }
   ],
   "alias": [
@@ -8920,13 +8648,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2023-11-23",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v11469",
   "vndbRelease": "r106195",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Takuyo Co., Ltd._月影の鎖 -錯乱パラノイア-（NS）.jpg",
   "brands": [
@@ -8940,14 +8667,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-27",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -8955,11 +8674,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%9C%88%E5%BD%B1%E3%81%AE%E9%8E%96%20-%E9%8C%AF%E4%B9%B1%E3%83%91%E3%83%A9%E3%83%8E%E3%82%A4%E3%82%A2-%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Oq8jlhL",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -8974,13 +8688,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2024-07-11",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-24",
   "vndb": "https://vndb.org/v12928",
   "vndbRelease": "r114760",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Takuyo Co., Ltd._月影の鎖 -狂爛モラトリアム-（NS）.jpg",
   "brands": [
@@ -8994,14 +8707,6 @@
    {
     "d": "2026-10-24",
     "ev": "重新翻译"
-   },
-   {
-    "d": "2026-11-27",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -9009,11 +8714,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%9C%88%E5%BD%B1%E3%81%AE%E9%8E%96%20-%E7%8B%82%E7%88%9B%E3%83%A2%E3%83%A9%E3%83%88%E3%83%AA%E3%82%A2%E3%83%A0-%5B20261024%5D.zip",
     "d": "2026-10-24"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/38e5OTm",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -9353,7 +9053,7 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/8xQ6bcQ",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5D%E8%92%BC%E5%A4%A9%E3%81%AE%E5%BD%BC%E6%96%B9_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E8%A1%A5%E4%B8%81%5B20261206%5D.zip",
     "d": "2026-12-06"
    }
   ],
@@ -13453,13 +13153,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-05-22",
-  "transDate": "2026-11-22",
+  "transDate": "2026-10-16",
   "vndb": "https://vndb.org/v50653",
   "vndbRelease": "r122547",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/LocaGames_魔女と亡霊のヴォロンテ（NS）.jpg",
   "brands": [
@@ -13473,10 +13172,6 @@
    {
     "d": "2026-10-16",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -13484,11 +13179,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E9%AD%94%E5%A5%B3%E3%81%A8%E4%BA%A1%E9%9C%8A%E3%81%AE%E3%83%B4%E3%82%A9%E3%83%AD%E3%83%B3%E3%83%86%5B20261016%5D.zip",
     "d": "2026-10-16"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/ka2GQuB",
-    "d": "2026-11-22"
    }
   ],
   "alias": [
@@ -13777,13 +13467,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-07-23",
-  "transDate": "2026-12-05",
+  "transDate": "2026-10-17",
   "vndb": "https://vndb.org/v1341",
   "vndbRelease": "r163779",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Takuyo Co., Ltd._ソラユメ（NS）.jpg",
   "brands": [
@@ -13797,14 +13486,6 @@
    {
     "d": "2026-10-17",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-25",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-05",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -13812,11 +13493,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%BD%E3%83%A9%E3%83%A6%E3%83%A1%5B20261017%5D.zip",
     "d": "2026-10-17"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/8xQgqUQ",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -14182,13 +13858,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-12-26",
-  "transDate": "2026-12-07",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v12436",
   "vndbRelease": "r26455",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Otomate_Jewelic Nightmare（PSP）.jpg",
   "brands": [
@@ -14202,10 +13877,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -14213,11 +13884,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DJewelic%20Nightmare%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/5LX8BIl",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -14267,13 +13933,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-06-27",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23772",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～地の章～（PSP）.jpg",
   "brands": [
@@ -14287,10 +13952,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -14298,11 +13959,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E5%9C%B0%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/exNBZtg",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -14318,13 +13974,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-04-27",
-  "transDate": "2026-12-07",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23770",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～水の章～（PSP）.jpg",
   "brands": [
@@ -14338,10 +13993,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -14349,11 +14000,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E6%B0%B4%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/4BRERCg",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -14369,13 +14015,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-12-20",
-  "transDate": "2026-12-07",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23769",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～火の章～（PSP）.jpg",
   "brands": [
@@ -14389,10 +14034,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -14400,11 +14041,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E7%81%AB%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/LkxAKu6",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -14421,13 +14057,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-02-28",
-  "transDate": "2026-12-06",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v11502",
   "vndbRelease": "r23771",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Plan Peace_Solomon's Ring ～風の章～（PSP）.jpg",
   "brands": [
@@ -14441,10 +14076,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-06",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -14452,11 +14083,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DSolomon%27s%20Ring%20%EF%BD%9E%E9%A2%A8%E3%81%AE%E7%AB%A0%EF%BD%9E%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Gd8zaiW",
-    "d": "2026-12-06"
    }
   ],
   "alias": [
@@ -14875,13 +14501,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-06-29",
-  "transDate": "2026-12-01",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v18295",
   "vndbRelease": "r49903",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Operetta_罪喰い ～千の呪い、千の祈り～ for V（PSV）.jpg",
   "brands": [
@@ -14895,10 +14520,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-01",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -14906,11 +14527,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5D%E7%BD%AA%E5%96%B0%E3%81%84%20%EF%BD%9E%E5%8D%83%E3%81%AE%E5%91%AA%E3%81%84%E3%80%81%E5%8D%83%E3%81%AE%E7%A5%88%E3%82%8A%EF%BD%9E%20for%20V%5B20261018%5D.zip",
     "d": "2026-10-18"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Oq8ELCL",
-    "d": "2026-12-01"
    }
   ],
   "alias": [
@@ -18007,13 +17623,12 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2011-04-07",
-  "transDate": "2026-12-07",
+  "transDate": "2026-10-18",
   "vndb": "https://vndb.org/v1739",
   "vndbRelease": "r13524",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/SPICA_ガーネット・クレイドル ポータブル ～鍵の姫巫女～（PSP）.jpg",
   "brands": [
@@ -18028,10 +17643,6 @@
    {
     "d": "2026-10-18",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -18039,11 +17650,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E3%82%AC%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%83%BB%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%89%E3%83%AB%20%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%20%EF%BD%9E%E9%8D%B5%E3%81%AE%E5%A7%AB%E5%B7%AB%E5%A5%B3%EF%BD%9E%5B20261022%5D.zip",
     "d": "2026-10-22"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Kn9bVsY",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -18123,13 +17729,12 @@
   "plat": "PSV",
   "orient": "乙女向",
   "release": "2017-06-22",
-  "transDate": "2026-12-05",
+  "transDate": "2026-10-22",
   "vndb": "https://vndb.org/v7203",
   "vndbRelease": "r50028",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Rejet Co., Ltd._TOKYOヤマノテBOYS for V MAIN DISC（PSV）.jpg",
   "brands": [
@@ -18140,22 +17745,11 @@
   ],
   "note": "实机无法存档，待修。",
   "retrans": true,
-  "history": [
-   {
-    "d": "2026-12-05",
-    "ev": "新增补丁"
-   }
-  ],
   "dls": [
    {
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSV/%5BPSV-JP%5DTOKYO%E3%83%A4%E3%83%9E%E3%83%8E%E3%83%86BOYS%20for%20V%20MAIN%20DISC%5B20261022%5D.zip",
     "d": "2026-10-22"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Lkx4eF6",
-    "d": "2026-12-05"
    }
   ],
   "alias": [
@@ -29874,13 +29468,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2018-08-02",
-  "transDate": "2026-12-04",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v16648",
   "vndbRelease": "r59920",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/OperaHouse Corporation_Vinculum Hearts ～アイリス魔法学園～（NS）.jpg",
   "brands": [
@@ -29894,14 +29487,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-04",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -29909,11 +29494,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DVinculum%20Hearts%20%EF%BD%9E%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9%E9%AD%94%E6%B3%95%E5%AD%A6%E5%9C%92%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/ka2l9TB",
-    "d": "2026-12-04"
    }
   ],
   "alias": [
@@ -30130,13 +29710,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-06-13",
-  "transDate": "2026-11-22",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v15511",
   "vndbRelease": "r63334",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._今宵、妖しい口づけを ～綺龍・千影・雪之丞編～（NS）.jpg",
   "brands": [
@@ -30150,10 +29729,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -30161,11 +29736,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E4%BB%8A%E5%AE%B5%E3%80%81%E5%A6%96%E3%81%97%E3%81%84%E5%8F%A3%E3%81%A5%E3%81%91%E3%82%92%20%EF%BD%9E%E7%B6%BA%E9%BE%8D%E3%83%BB%E5%8D%83%E5%BD%B1%E3%83%BB%E9%9B%AA%E4%B9%8B%E4%B8%9E%E7%B7%A8%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/w4eqqsK",
-    "d": "2026-11-22"
    }
   ],
   "alias": [
@@ -30182,13 +29752,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-06-13",
-  "transDate": "2026-11-22",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v15511",
   "vndbRelease": "r63333",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._今宵、妖しい口づけを ～雅・京牙・沙門編～（NS）.jpg",
   "brands": [
@@ -30202,10 +29771,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
    }
   ],
   "dls": [
@@ -30213,11 +29778,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E4%BB%8A%E5%AE%B5%E3%80%81%E5%A6%96%E3%81%97%E3%81%84%E5%8F%A3%E3%81%A5%E3%81%91%E3%82%92%20%EF%BD%9E%E9%9B%85%E3%83%BB%E4%BA%AC%E7%89%99%E3%83%BB%E6%B2%99%E9%96%80%E7%B7%A8%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/ka2wECB",
-    "d": "2026-11-22"
    }
   ],
   "alias": [
@@ -30375,13 +29935,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-08-29",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v16051",
   "vndbRelease": "r64911",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._恋してしまった星の王子 ～制裁院編～（NS）.jpg",
   "brands": [
@@ -30395,14 +29954,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30410,11 +29961,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%81%8B%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E6%98%9F%E3%81%AE%E7%8E%8B%E5%AD%90%20%EF%BD%9E%E5%88%B6%E8%A3%81%E9%99%A2%E7%B7%A8%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/MnNQVix",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30433,13 +29979,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2019-08-29",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v16051",
   "vndbRelease": "r64912",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._恋してしまった星の王子 ～誓願院編～（NS）.jpg",
   "brands": [
@@ -30453,14 +29998,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30468,11 +30005,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%81%8B%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E6%98%9F%E3%81%AE%E7%8E%8B%E5%AD%90%20%EF%BD%9E%E8%AA%93%E9%A1%98%E9%99%A2%E7%B7%A8%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/ka2PWUB",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30690,13 +30222,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-08-27",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v22762",
   "vndbRelease": "r163610",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._魔界王子と魅惑のナイトメア ～甘美の口づけ～（NS）.jpg",
   "brands": [
@@ -30710,14 +30241,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30725,11 +30248,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E9%AD%94%E7%95%8C%E7%8E%8B%E5%AD%90%E3%81%A8%E9%AD%85%E6%83%91%E3%81%AE%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2%20%EF%BD%9E%E7%94%98%E7%BE%8E%E3%81%AE%E5%8F%A3%E3%81%A5%E3%81%91%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/9dQn7Sd",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30746,13 +30264,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2025-09-22",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v22762",
   "vndbRelease": "r142211",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._魔界王子と魅惑のナイトメア ～誘惑の口づけ～（NS）.jpg",
   "brands": [
@@ -30766,14 +30283,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30781,11 +30290,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E9%AD%94%E7%95%8C%E7%8E%8B%E5%AD%90%E3%81%A8%E9%AD%85%E6%83%91%E3%81%AE%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2%20%EF%BD%9E%E8%AA%98%E6%83%91%E3%81%AE%E5%8F%A3%E3%81%A5%E3%81%91%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/w4e77CK",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -30802,13 +30306,12 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-04-24",
-  "transDate": "2026-12-07",
+  "transDate": "2026-11-19",
   "vndb": "https://vndb.org/v22762",
   "vndbRelease": "r162421",
   "lang": "JP",
   "type": [
-   "预翻译",
-   "补丁 · 未测试"
+   "预翻译"
   ],
   "cover": "/img/trans-covers/Voltage Inc._魔界王子と魅惑のナイトメア ～魔性の口づけ～（NS）.jpg",
   "brands": [
@@ -30822,14 +30325,6 @@
    {
     "d": "2026-11-19",
     "ev": "新增预翻译"
-   },
-   {
-    "d": "2026-11-22",
-    "ev": "新增补丁"
-   },
-   {
-    "d": "2026-12-07",
-    "ev": "补丁改字体排版"
    }
   ],
   "dls": [
@@ -30837,11 +30332,6 @@
     "t": "预翻译",
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E9%AD%94%E7%95%8C%E7%8E%8B%E5%AD%90%E3%81%A8%E9%AD%85%E6%83%91%E3%81%AE%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2%20%EF%BD%9E%E9%AD%94%E6%80%A7%E3%81%AE%E5%8F%A3%E3%81%A5%E3%81%91%EF%BD%9E%5B20261119%5D.zip",
     "d": "2026-11-19"
-   },
-   {
-    "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/Q1zANtm",
-    "d": "2026-12-07"
    }
   ],
   "alias": [
@@ -31652,7 +31142,7 @@
    },
    {
     "t": "补丁",
-    "u": "https://pan.huang1111.cn/s/znMEQHM",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E8%A1%A5%E4%B8%81/PC/%5BPC-JP%5D%E5%86%A0%E3%82%92%E6%8C%81%E3%81%A4%E7%A5%9E%E3%81%AE%E6%89%8B%5B20261207%5D.zip",
     "d": "2026-12-07"
    }
   ],
