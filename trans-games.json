@@ -1584,7 +1584,8 @@
    "あやかしごはん",
    "妖怪米饭",
    "妖怪飯",
-   "妖怪饭～大碗开动！～ for S"
+   "妖怪饭～大碗开动！～ for S",
+   "妖怪饭"
   ]
  },
  {
@@ -3158,7 +3159,8 @@
   ],
   "alias": [
    "Handsome Laundering -the mystic lover-",
-   "麻煩清理專家咖啡店 -the mystic lover-"
+   "麻煩清理專家咖啡店 -the mystic lover-",
+   "麻烦清理专家咖啡店 -the mystic lover-"
   ]
  },
  {
@@ -3791,7 +3793,8 @@
   ],
   "alias": [
    "S.Y.K ~Renshouden~",
-   "S.Y.K ～蓮咲伝～"
+   "S.Y.K ～蓮咲伝～",
+   "S.Y.K ～莲咲伝～"
   ]
  },
  {
@@ -3837,7 +3840,8 @@
   "alias": [
    "Nise no Chigiri",
    "Eternal Vows",
-   "二世之約"
+   "二世之約",
+   "二世之约"
   ]
  },
  {
@@ -14143,7 +14147,8 @@
   "alias": [
    "Senjuushi: Rhodoknight",
    "千銃士:Rhodoknight",
-   "せんじゅうし：ろーどないと"
+   "せんじゅうし：ろーどないと",
+   "千铳士:Rhodoknight"
   ]
  },
  {
@@ -20468,7 +20473,8 @@
    "Angel Profile",
    "天使计划",
    "天使計劃Angel Profile",
-   "ANGEL PROFILE"
+   "ANGEL PROFILE",
+   "天使计划Angel Profile"
   ]
  },
  {
@@ -21728,7 +21734,8 @@
   "alias": [
    "Collar x Malice",
    "項圈×惡意",
-   "Collar×Malice"
+   "Collar×Malice",
+   "项圈×恶意"
   ]
  },
  {
@@ -22152,7 +22159,8 @@
    "Code：Realize ～创世的公主～",
    "Code︰Realize ～創世的公主～",
    "Code:Realize ～彩虹的花束～",
-   "Code:Realize～创世的公主～"
+   "Code:Realize～创世的公主～",
+   "Code︰Realize ～创世的公主～"
   ]
  },
  {
@@ -23789,7 +23797,8 @@
   ],
   "alias": [
    "Boy x Boy ~Shiritsu Kouryou Gakuin Seishinryou~",
-   "BOY×BOY 〜私立光稜学院诚心寮〜"
+   "BOY×BOY 〜私立光稜学院诚心寮〜",
+   "BOY×BOY 〜私立光棱学院诚心寮〜"
   ]
  },
  {
@@ -30418,7 +30427,9 @@
    "喧嘩番長乙女",
    "喧嘩番長 乙女",
    "喧哗番长 乙女 Double Pack",
-   "喧嘩番長 乙女 Double Pack"
+   "喧嘩番長 乙女 Double Pack",
+   "喧哗番长乙女",
+   "喧哗番长 乙女"
   ]
  },
  {
@@ -32083,7 +32094,8 @@
   ],
   "alias": [
    "Junsei Yasaotoko",
-   "純正優男"
+   "純正優男",
+   "纯正优男"
   ]
  },
  {
@@ -32900,7 +32912,8 @@
   "alias": [
    "Under the Moon ~Tsukiiro Ehon~",
    "Under the Moon ～月色繪本～",
-   "Under The Moon"
+   "Under The Moon",
+   "Under the Moon ～月色绘本～"
   ]
  },
  {
@@ -33295,6 +33308,104 @@
   "alias": [
    "Torikago no Marriage",
    "鸟笼婚姻"
+  ]
+ },
+ {
+  "name": "MIX DUNK KING OF BASKETBALL",
+  "nameTbl": "MIX DUNK KING OF BASKETBALL（NS）",
+  "brand": "Otomate",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2026-11-26",
+  "transDate": "2026-12-08",
+  "vndb": "https://vndb.org/v56686",
+  "vndbRelease": "r136380",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Otomate_MIX DUNK KING OF BASKETBALL（NS）.jpg",
+  "brands": [
+   "Otomate"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DMIX%20DUNK%20KING%20OF%20BASKETBALL%5B20261208%5D.zip"
+   }
+  ],
+  "alias": [
+   "MIX DUNK -KING OF BASKETBALL-"
+  ]
+ },
+ {
+  "name": "天獄ストラグル -strayside-",
+  "nameTbl": "天獄ストラグル -strayside-（NS）",
+  "brand": "Otomate",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2022-07-28",
+  "transDate": "2026-12-08",
+  "vndb": "https://vndb.org/v33150",
+  "vndbRelease": "r85621",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Otomate_天獄ストラグル -strayside-（NS）.jpg",
+  "brands": [
+   "Otomate"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%A4%A9%E7%8D%84%E3%82%B9%E3%83%88%E3%83%A9%E3%82%B0%E3%83%AB%20-strayside-%5B20261208%5D.zip"
+   }
+  ],
+  "alias": [
+   "Tengoku Struggle -strayside-",
+   "天獄亂鬪 -strayside-",
+   "天狱乱斗 -strayside-"
+  ]
+ },
+ {
+  "name": "アメトカゲ",
+  "nameTbl": "アメトカゲ（PC）",
+  "brand": "Unit Cheese",
+  "publisher": "Unit Cheese",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2014-12-30",
+  "transDate": "2026-12-08",
+  "vndb": "https://vndb.org/v24529",
+  "vndbRelease": "r60180",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Unit Cheese_アメトカゲ（PC）.jpg",
+  "brands": [
+   "Unit Cheese"
+  ],
+  "publishers": [
+   "Unit Cheese"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%82%A2%E3%83%A1%E3%83%88%E3%82%AB%E3%82%B2%5B20261208%5D.zip"
+   }
+  ],
+  "alias": [
+   "Ame to Kage"
   ]
  }
 ]
