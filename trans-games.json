@@ -3995,7 +3995,7 @@
   "plat": "PC",
   "orient": "乙女向",
   "release": "2011-06-30",
-  "transDate": "2026-12-03",
+  "transDate": "2026-12-09",
   "vndb": "https://vndb.org/v6974",
   "vndbRelease": "r13819",
   "lang": "JP",
@@ -4023,6 +4023,10 @@
    {
     "d": "2026-12-03",
     "ev": "新增补丁"
+   },
+   {
+    "d": "2026-12-09",
+    "ev": "补丁修bug"
    }
   ],
   "dls": [
@@ -4033,8 +4037,8 @@
    },
    {
     "t": "补丁",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5D%E9%9B%85%E6%81%8B%20%EF%BD%9EMIYAKO%EF%BD%9E%20%E6%9C%88%E8%A9%A0%E3%81%AE%E5%A4%A2%5B20261203%5D.zip",
-    "d": "2026-12-03"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5D%E9%9B%85%E6%81%8B%20%EF%BD%9EMIYAKO%EF%BD%9E%20%E6%9C%88%E8%A9%A0%E3%81%AE%E5%A4%A2%5B20261209%5D.zip",
+    "d": "2026-12-09"
    }
   ],
   "alias": [
