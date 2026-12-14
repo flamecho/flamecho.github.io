@@ -32822,6 +32822,9 @@
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DTu%20Me%20Manques%5B20261214%5D.zip",
     "d": "2026-12-14"
    }
+  ],
+  "alias": [
+   "テュムマンク"
   ]
  },
  {
@@ -33450,6 +33453,644 @@
    "Katakoi Contrast -way of parting-",
    "片恋いコントラスト ―way of parting―",
    "トリコリティ アイズ -トゥインクル ショータイム-"
+  ]
+ },
+ {
+  "name": "冬園サクリフィス",
+  "nameTbl": "冬園サクリフィス（NS）",
+  "brand": "Design Factory Co., Ltd.",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2025-02-27",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v49601",
+  "vndbRelease": "r119756",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Design Factory Co., Ltd._冬園サクリフィス（NS）.jpg",
+  "brands": [
+   "Design Factory Co., Ltd.",
+   "Otomate"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%86%AC%E5%9C%92%E3%82%B5%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A3%E3%82%B9%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Fuyuzono Sacrifice",
+   "冬園的祭奠",
+   "冬园的祭奠"
+  ]
+ },
+ {
+  "name": "大正メビウスライン 大全",
+  "nameTbl": "大正メビウスライン 大全（NS）",
+  "brand": "Holicworks Co., Ltd.",
+  "publisher": "Dramatic Create",
+  "plat": "NS",
+  "orient": "蔷薇向",
+  "release": "2021-01-28",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v2088",
+  "vndbRelease": "r74373",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Holicworks Co., Ltd._大正メビウスライン 大全（NS）.jpg",
+  "brands": [
+   "Holicworks Co., Ltd."
+  ],
+  "publishers": [
+   "Dramatic Create"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%A4%A7%E6%AD%A3%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%20%E5%A4%A7%E5%85%A8%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Taishou Mebiusline",
+   "大正メビウスライン"
+  ]
+ },
+ {
+  "name": "Littlebird/TrueEyes",
+  "nameTbl": "Littlebird/TrueEyes（PC）",
+  "brand": "spice+",
+  "publisher": "spice+",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2021-06-11",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v32819",
+  "vndbRelease": "r84716",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/spice+_Littlebird_TrueEyes（PC）.jpg",
+  "brands": [
+   "spice+"
+  ],
+  "publishers": [
+   "spice+"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DLittlebird%20TrueEyes%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "リトルバード,トゥルーアイズ"
+  ]
+ },
+ {
+  "name": "そして僕らは、",
+  "nameTbl": "そして僕らは、（PC）",
+  "brand": "Spray",
+  "publisher": "Spray",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2004-01-30",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3253",
+  "vndbRelease": "r6360",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Spray_そして僕らは、（PC）.jpg",
+  "brands": [
+   "Spray"
+  ],
+  "publishers": [
+   "Spray"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%81%9D%E3%81%97%E3%81%A6%E5%83%95%E3%82%89%E3%81%AF%E3%80%81%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Soshite Bokura wa,",
+   "そして僕はゆるやかに呼吸する"
+  ]
+ },
+ {
+  "name": "ツキガミ",
+  "nameTbl": "ツキガミ（PC）",
+  "brand": "LoveDelivery",
+  "publisher": "LoveDelivery",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2007-03-02",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v2332",
+  "vndbRelease": "r4559",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/LoveDelivery_ツキガミ（PC）.jpg",
+  "brands": [
+   "LoveDelivery"
+  ],
+  "publishers": [
+   "LoveDelivery"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%84%E3%82%AD%E3%82%AC%E3%83%9F%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Tsukigami",
+   "ツキミチシルベ"
+  ]
+ },
+ {
+  "name": "大正メビウスライン 帝都備忘録",
+  "nameTbl": "大正メビウスライン 帝都備忘録（PC）",
+  "brand": "LoveDelivery",
+  "publisher": "LoveDelivery",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2015-12-18",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v16418",
+  "vndbRelease": "r37601",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/LoveDelivery_大正メビウスライン 帝都備忘録（PC）.jpg",
+  "brands": [
+   "LoveDelivery"
+  ],
+  "publishers": [
+   "LoveDelivery"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%A4%A7%E6%AD%A3%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%20%E5%B8%9D%E9%83%BD%E5%82%99%E5%BF%98%E9%8C%B2%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Taishou Mebiusline Teito Bibouroku"
+  ]
+ },
+ {
+  "name": "大正メビウスライン",
+  "nameTbl": "大正メビウスライン（PC）",
+  "brand": "LoveDelivery",
+  "publisher": "LoveDelivery",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2012-12-21",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v2088",
+  "vndbRelease": "r4086",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/LoveDelivery_大正メビウスライン（PC）.jpg",
+  "brands": [
+   "LoveDelivery"
+  ],
+  "publishers": [
+   "LoveDelivery"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%A4%A7%E6%AD%A3%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Taishou Mebiusline",
+   "大正小小先生"
+  ]
+ },
+ {
+  "name": "恋愛破局請負人 特別編",
+  "nameTbl": "恋愛破局請負人 特別編（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2004-09-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3471",
+  "vndbRelease": "r30708",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_恋愛破局請負人 特別編（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%81%8B%E6%84%9B%E7%A0%B4%E5%B1%80%E8%AB%8B%E8%B2%A0%E4%BA%BA%20%E7%89%B9%E5%88%A5%E7%B7%A8%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Ren'ai Hakyoku Ukeoinin",
+   "恋愛破局請負人"
+  ]
+ },
+ {
+  "name": "恋愛破局請負人",
+  "nameTbl": "恋愛破局請負人（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2004-09-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3471",
+  "vndbRelease": "r6742",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_恋愛破局請負人（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%81%8B%E6%84%9B%E7%A0%B4%E5%B1%80%E8%AB%8B%E8%B2%A0%E4%BA%BA%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Ren'ai Hakyoku Ukeoinin"
+  ]
+ },
+ {
+  "name": "恋色の絵具 特別編",
+  "nameTbl": "恋色の絵具 特別編（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2005-09-22",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3461",
+  "vndbRelease": "r30702",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_恋色の絵具 特別編（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%81%8B%E8%89%B2%E3%81%AE%E7%B5%B5%E5%85%B7%20%E7%89%B9%E5%88%A5%E7%B7%A8%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Koiiro no Enogu"
+  ]
+ },
+ {
+  "name": "恋色の絵具",
+  "nameTbl": "恋色の絵具（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2005-09-22",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3461",
+  "vndbRelease": "r6731",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_恋色の絵具（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%81%8B%E8%89%B2%E3%81%AE%E7%B5%B5%E5%85%B7%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Koiiro no Enogu"
+  ]
+ },
+ {
+  "name": "籠ノ中の愛想曲 特別編",
+  "nameTbl": "籠ノ中の愛想曲 特別編（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2005-01-21",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3469",
+  "vndbRelease": "r30706",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_籠ノ中の愛想曲 特別編（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E7%B1%A0%E3%83%8E%E4%B8%AD%E3%81%AE%E6%84%9B%E6%83%B3%E6%9B%B2%20%E7%89%B9%E5%88%A5%E7%B7%A8%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Kago no Naka no Serenade"
+  ]
+ },
+ {
+  "name": "籠ノ中の愛想曲",
+  "nameTbl": "籠ノ中の愛想曲（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2005-01-21",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3469",
+  "vndbRelease": "r6740",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_籠ノ中の愛想曲（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E7%B1%A0%E3%83%8E%E4%B8%AD%E3%81%AE%E6%84%9B%E6%83%B3%E6%9B%B2%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Kago no Naka no Serenade"
+  ]
+ },
+ {
+  "name": "蒼黒の月",
+  "nameTbl": "蒼黒の月（PC）",
+  "brand": "Moon Parrot",
+  "publisher": "Moon Parrot",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2001-05-18",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v144",
+  "vndbRelease": "r249",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Moon Parrot_蒼黒の月（PC）.jpg",
+  "brands": [
+   "Moon Parrot"
+  ],
+  "publishers": [
+   "Moon Parrot"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%92%BC%E9%BB%92%E3%81%AE%E6%9C%88%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Kuro no Tsuki"
+  ]
+ },
+ {
+  "name": "蒼黒の月外伝 ～幻夜の書～",
+  "nameTbl": "蒼黒の月外伝 ～幻夜の書～（PC）",
+  "brand": "Moon Parrot",
+  "publisher": "Moon Parrot",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2002-05-10",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v15146",
+  "vndbRelease": "r33754",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Moon Parrot_蒼黒の月外伝 ～幻夜の書～（PC）.jpg",
+  "brands": [
+   "Moon Parrot"
+  ],
+  "publishers": [
+   "Moon Parrot"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%92%BC%E9%BB%92%E3%81%AE%E6%9C%88%E5%A4%96%E4%BC%9D%EF%BD%9E%E5%B9%BB%E5%A4%9C%E3%81%AE%E6%9B%B8%EF%BD%9E%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Kuro no Tsuki Gaiden ~Gen'ya no Sho~"
+  ]
+ },
+ {
+  "name": "裸執事",
+  "nameTbl": "裸執事（PC）",
+  "brand": "Mada Koubou",
+  "publisher": "Mada Koubou",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2011-09-16",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v4107",
+  "vndbRelease": "r26144",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Mada Koubou_裸執事（PC）.jpg",
+  "brands": [
+   "Mada Koubou"
+  ],
+  "publishers": [
+   "Mada Koubou"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%A3%B8%E5%9F%B7%E4%BA%8B%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Hadaka Shitsuji",
+   "Hadaka Shitsuji - Naked Butlers",
+   "裸执事"
+  ]
+ },
+ {
+  "name": "裸執事ファンディスク ～やらしつじ＆やさしつじ～",
+  "nameTbl": "裸執事ファンディスク ～やらしつじ＆やさしつじ～（PC）",
+  "brand": "Mada Koubou",
+  "publisher": "Mada Koubou",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2013-11-15",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v10290",
+  "vndbRelease": "r20809",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Mada Koubou_裸執事ファンディスク ～やらしつじ＆やさしつじ～（PC）.jpg",
+  "brands": [
+   "Mada Koubou"
+  ],
+  "publishers": [
+   "Mada Koubou"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%A3%B8%E5%9F%B7%E4%BA%8B%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%EF%BD%9E%E3%82%84%E3%82%89%E3%81%97%E3%81%A4%E3%81%98%EF%BC%86%E3%82%84%E3%81%95%E3%81%97%E3%81%A4%E3%81%98%EF%BD%9E%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Hadaka Shitsuji ~Yarashitsuji & Yasashitsuji~",
+   "Hadaka Shitsuji - Spice & Sugar"
+  ]
+ },
+ {
+  "name": "裸執事 ～過去編～",
+  "nameTbl": "裸執事 ～過去編～（PC）",
+  "brand": "Mada Koubou",
+  "publisher": "Mada Koubou",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2015-10-02",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v19007",
+  "vndbRelease": "r45056",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Mada Koubou_裸執事 ～過去編～（PC）.jpg",
+  "brands": [
+   "Mada Koubou"
+  ],
+  "publishers": [
+   "Mada Koubou"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%A3%B8%E5%9F%B7%E4%BA%8B%EF%BD%9E%E9%81%8E%E5%8E%BB%E7%B7%A8%EF%BD%9E%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "裸执事"
+  ]
+ },
+ {
+  "name": "仔羊捕獲ケーカク！ スイートボーイズライフ",
+  "nameTbl": "仔羊捕獲ケーカク！ スイートボーイズライフ（PS2）",
+  "brand": "Bmate ★",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "PS2",
+  "orient": "蔷薇向",
+  "release": "2006-11-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v25121",
+  "vndbRelease": "r61646",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Bmate ★_仔羊捕獲ケーカク！ スイートボーイズライフ（PS2）.jpg",
+  "brands": [
+   "Bmate ★"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PS2/%5BPS2-JP%5D%E4%BB%94%E7%BE%8A%E6%8D%95%E7%8D%B2%E3%82%B1%E3%83%BC%E3%82%AB%E3%82%AF%EF%BC%81%20%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%82%A4%E3%82%BA%E3%83%A9%E3%82%A4%E3%83%95%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ],
+  "alias": [
+   "Kohitsuji Hokaku Keikaku! Sweet Boys Life"
   ]
  }
 ]
