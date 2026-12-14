@@ -3107,40 +3107,6 @@
   ]
  },
  {
-  "name": "帝國カレイド-万華の革命-",
-  "nameTbl": "帝國カレイド -万華の革命-（NS）",
-  "brand": "OperaHouse Corporation",
-  "publisher": "D3PUBLISHER INC.",
-  "plat": "NS",
-  "orient": "乙女向",
-  "release": "2018-03-29",
-  "transDate": "2026-09-21",
-  "vndb": "https://vndb.org/v16651",
-  "vndbRelease": "r56182",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/OperaHouse Corporation_帝國カレイド-万華の革命-（NS）.jpg",
-  "brands": [
-   "OperaHouse Corporation"
-  ],
-  "publishers": [
-   "D3PUBLISHER INC."
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%B8%9D%E5%9C%8B%E3%82%AB%E3%83%AC%E3%82%A4%E3%83%89%20-%E4%B8%87%E8%8F%AF%E3%81%AE%E9%9D%A9%E5%91%BD-%5B20260921%5D.zip"
-   }
-  ],
-  "alias": [
-   "Teikoku Kaleido -Banka no Kakumei-",
-   "帝國カレイド―万華の革命―",
-   "The Charming Empire"
-  ]
- },
- {
   "name": "学園CLUB ～放課後のヒミツ～",
   "nameTbl": "学園CLUB～放課後のヒミツ～（NS）",
   "brand": "OperaHouse Corporation",
@@ -4943,41 +4909,6 @@
    "Beastmaster and Princes",
    "驯兽师与王子殿下～花与雪～",
    "猛兽使与王子殿下～Flower ＆ Snow～"
-  ]
- },
- {
-  "name": "片恋いコントラスト ―collection of branch―",
-  "nameTbl": "片恋いコントラスト ―collection of branch―（三合一）（NS）",
-  "brand": "Otomate",
-  "publisher": "Frontier Works Inc.",
-  "plat": "NS",
-  "orient": "乙女向",
-  "release": "2019-08-22",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v21788",
-  "vndbRelease": "r62781",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/Otomate_片恋いコントラスト ―collection of branch―（NS）.jpg",
-  "brands": [
-   "Otomate"
-  ],
-  "publishers": [
-   "Frontier Works Inc.",
-   "Idea Factory Co., Ltd."
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E7%89%87%E6%81%8B%E3%81%84%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%20%E2%80%95collection%20of%20branch%E2%80%95%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "Katakoi Contrast -way of parting-",
-   "片恋いコントラスト ―way of parting―",
-   "トリコリティ アイズ -トゥインクル ショータイム-"
   ]
  },
  {
@@ -10423,38 +10354,6 @@
    "에덴의 너머",
    "Bên Kia Vườn Địa Đàng",
    "超越伊甸园"
-  ]
- },
- {
-  "name": "Mr. Giancarlo \"The Boss\"",
-  "nameTbl": "Mr. Giancarlo \"The Boss\"（质量不佳勉强能用）（PC）",
-  "brand": "Tennenouji",
-  "publisher": "Tennenouji",
-  "plat": "PC",
-  "orient": "蔷薇向",
-  "release": "2024-10-12",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v47337",
-  "vndbRelease": "r113715",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/Tennenouji_Mr. Giancarlo _The Boss_（PC）.jpg",
-  "brands": [
-   "Tennenouji"
-  ],
-  "publishers": [
-   "Tennenouji"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DMr.%20Giancarlo%20%27%27The%20Boss%27%27%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "Mr. Giancarlo"
   ]
  },
  {
@@ -32424,8 +32323,1018 @@
    }
   ],
   "alias": [
-   "Hakuouki Ibun: Berezinskii no Majo",
-   "薄樱鬼异闻 ベレジンスキーの魔女"
+   "Hakuouki Ibun: Berezinskii no Majo"
+  ]
+ },
+ {
+  "name": "RAKIDOMania black dog",
+  "nameTbl": "RAKIDOMania black dog（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2015-10-10",
+  "transDate": "2026-12-14",
+  "vndb": "https://chii.in/subject/557693",
+  "vndbRelease": "",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_RAKIDOMania black dog（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DRAKIDOMania%20black%20dog%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "RAKIDOMania yellow star",
+  "nameTbl": "RAKIDOMania yellow star（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2015-10-10",
+  "transDate": "2026-12-14",
+  "vndb": "https://chii.in/subject/557692",
+  "vndbRelease": "",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_RAKIDOMania yellow star（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DRAKIDOMania%20yellow%20star%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "白虎隊 志士異聞記",
+  "nameTbl": "白虎隊 志士異聞記（NS）",
+  "brand": "OperaHouse Corporation",
+  "publisher": "OperaHouse Corporation",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2021-02-04",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v16654",
+  "vndbRelease": "r77634",
+  "lang": "EN",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/OperaHouse Corporation_白虎隊 志士異聞記（NS）.jpg",
+  "brands": [
+   "OperaHouse Corporation"
+  ],
+  "publishers": [
+   "OperaHouse Corporation"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-EN%5D%E7%99%BD%E8%99%8E%E9%9A%8A%20%E5%BF%97%E5%A3%AB%E7%95%B0%E8%81%9E%E8%A8%98%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Spiral Memoria ～私と出逢う夏～",
+  "nameTbl": "Spiral Memoria ～私と出逢う夏～（NS）",
+  "brand": "OperaHouse Corporation",
+  "publisher": "OperaHouse Corporation",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2020-07-30",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v20970",
+  "vndbRelease": "r72694",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/OperaHouse Corporation_Spiral Memoria ～私と出逢う夏～（NS）.jpg",
+  "brands": [
+   "OperaHouse Corporation"
+  ],
+  "publishers": [
+   "OperaHouse Corporation"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DSpiral%20Memoria%EF%BD%9E%E7%A7%81%E3%81%A8%E5%87%BA%E9%80%A2%E3%81%86%E5%A4%8F%EF%BD%9E%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "プリンセスクローゼット",
+  "nameTbl": "プリンセスクローゼット（NS）",
+  "brand": "more games Co.,Ltd.",
+  "publisher": "OperaHouse Corporation",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2023-06-22",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v20993",
+  "vndbRelease": "r108202",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/more games Co.,Ltd._プリンセスクローゼット（NS）.jpg",
+  "brands": [
+   "more games Co.,Ltd."
+  ],
+  "publishers": [
+   "OperaHouse Corporation"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BB%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BC%E3%83%83%E3%83%88%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Melting pot.",
+  "nameTbl": "Melting pot.（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2012-03-05",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v10701",
+  "vndbRelease": "r21718",
+  "lang": "EN",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_Melting pot.（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-EN%5DMelting%20pot%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "AIは砂漠のバラの夢を視る",
+  "nameTbl": "AIは砂漠のバラの夢を視る（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2017-12-09",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v22215",
+  "vndbRelease": "r54711",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_AIは砂漠のバラの夢を視る（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DAI%E3%81%AF%E7%A0%82%E6%BC%A0%E3%81%AE%E3%83%90%E3%83%A9%E3%81%AE%E5%A4%A2%E3%82%92%E8%A6%96%E3%82%8B%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Blind…",
+  "nameTbl": "Blind…（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2012-12-18",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v12138",
+  "vndbRelease": "r30820",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_Blind…（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DBlind%E2%80%A6%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "CHOICE",
+  "nameTbl": "CHOICE（PC）",
+  "brand": "amoroso",
+  "publisher": "amoroso",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2011-11-13",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v24613",
+  "vndbRelease": "r60429",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/amoroso_CHOICE（PC）.jpg",
+  "brands": [
+   "amoroso"
+  ],
+  "publishers": [
+   "amoroso"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DCHOICE%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Dear Maiden",
+  "nameTbl": "Dear Maiden（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2012-07-14",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v12137",
+  "vndbRelease": "r25644",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_Dear Maiden（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DDear%20Maiden%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "GianCarlo's Lucky Happy Life",
+  "nameTbl": "GianCarlo's Lucky Happy Life（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2011-08-05",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v7760",
+  "vndbRelease": "r15577",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_GianCarlo's Lucky Happy Life（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DGianCarlo%27s%20Lucky%20Happy%20Life%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Mr. Giancarlo \"The Boss\"",
+  "nameTbl": "Mr. Giancarlo \"The Boss\"（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2024-10-12",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v47337",
+  "vndbRelease": "r113715",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_Mr. Giancarlo _The Boss_（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-14",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DMr.%20Giancarlo%20%27%27The%20Boss%27%27%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Obey Me! Sinner's Choice Lucifer",
+  "nameTbl": "Obey Me! Sinner's Choice Lucifer（PC）",
+  "brand": "Frontwing",
+  "publisher": "Good Smile Company, Inc.",
+  "plat": "PC",
+  "orient": "其他",
+  "release": "2026-11-16",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v63472",
+  "vndbRelease": "r151820",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Frontwing_Obey Me! Sinner's Choice Lucifer（PC）.jpg",
+  "brands": [
+   "Frontwing"
+  ],
+  "publishers": [
+   "Good Smile Company, Inc.",
+   "NTT Solmare Corporation"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DObey%20Me%21%20Sinner%27s%20Choice%20Lucifer%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Star's Lover “リア恋” だって、いいじゃない!",
+  "nameTbl": "Star's Lover “リア恋” だって、いいじゃない!（PC）",
+  "brand": "entremets",
+  "publisher": "entremets",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2019-07-26",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v25500",
+  "vndbRelease": "r62735",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/entremets_Star's Lover “リア恋” だって、いいじゃない!（PC）.jpg",
+  "brands": [
+   "entremets"
+  ],
+  "publishers": [
+   "entremets"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DStar%27s%20Lover%20%E2%80%9C%E3%83%AA%E3%82%A2%E6%81%8B%E2%80%9D%20%E3%81%A0%E3%81%A3%E3%81%A6%E3%80%81%E3%81%84%E3%81%84%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%21%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "Tu Me Manques",
+  "nameTbl": "Tu Me Manques（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2013-07-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v13173",
+  "vndbRelease": "r28464",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_Tu Me Manques（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DTu%20Me%20Manques%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "この星最後の恋愛を。",
+  "nameTbl": "この星最後の恋愛を。（PC）",
+  "brand": "Eclair",
+  "publisher": "Eclair",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2019-02-14",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v25347",
+  "vndbRelease": "r62284",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Eclair_この星最後の恋愛を。（PC）.jpg",
+  "brands": [
+   "Eclair"
+  ],
+  "publishers": [
+   "Eclair"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%81%93%E3%81%AE%E6%98%9F%E6%9C%80%E5%BE%8C%E3%81%AE%E6%81%8B%E6%84%9B%E3%82%92%E3%80%82%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "コイビト游戯",
+  "nameTbl": "コイビト游戯（PC）",
+  "brand": "PIL/SLASH",
+  "publisher": "",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2008-03-13",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3659",
+  "vndbRelease": "r7032",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/PIL_SLASH_コイビト游戯（PC）.jpg",
+  "brands": [
+   "PIL/SLASH"
+  ],
+  "publishers": [],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%82%B3%E3%82%A4%E3%83%93%E3%83%88%E6%B8%B8%E6%88%AF%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "ジャンのためなら世界を壊す",
+  "nameTbl": "ジャンのためなら世界を壊す（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2012-04-08",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v26516",
+  "vndbRelease": "r66253",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_ジャンのためなら世界を壊す（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%82%B8%E3%83%A3%E3%83%B3%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AA%E3%82%89%E4%B8%96%E7%95%8C%E3%82%92%E5%A3%8A%E3%81%99%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "セレスティン ～光と影と宇宙海賊～",
+  "nameTbl": "セレスティン ～光と影と宇宙海賊～（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2002-08-30",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3483",
+  "vndbRelease": "r6759",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_セレスティン ～光と影と宇宙海賊～（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%82%BB%E3%83%AC%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%EF%BD%9E%E5%85%89%E3%81%A8%E5%BD%B1%E3%81%A8%E5%AE%87%E5%AE%99%E6%B5%B7%E8%B3%8A%EF%BD%9E%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "ラッキードッグ1 Secret Diary F",
+  "nameTbl": "ラッキードッグ1 Secret Diary F（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2014-12-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v16408",
+  "vndbRelease": "r37572",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_ラッキードッグ1 Secret Diary F（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%89%E3%83%83%E3%82%B01%20Secret%20Diary%20F%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "ラッキードッグ1 Secret Diary L",
+  "nameTbl": "ラッキードッグ1 Secret Diary L（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2014-12-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v16408",
+  "vndbRelease": "r37573",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_ラッキードッグ1 Secret Diary L（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%89%E3%83%83%E3%82%B01%20Secret%20Diary%20L%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "ラッキードッグ1+badegg",
+  "nameTbl": "ラッキードッグ1+badegg（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2018-12-28",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v4918",
+  "vndbRelease": "r9331",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_ラッキードッグ1+badegg（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%89%E3%83%83%E3%82%B01%2Bbadegg%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "ラッキードッグ1",
+  "nameTbl": "ラッキードッグ1（PC）",
+  "brand": "Tennenouji",
+  "publisher": "Tennenouji",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2009-06-10",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v1564",
+  "vndbRelease": "r3076",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tennenouji_ラッキードッグ1（PC）.jpg",
+  "brands": [
+   "Tennenouji"
+  ],
+  "publishers": [
+   "Tennenouji"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%89%E3%83%83%E3%82%B01%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "悪卵同人ゲーム「ジュリジャン限定」",
+  "nameTbl": "悪卵同人ゲーム「ジュリジャン限定」（PC）",
+  "brand": "HONEY☆EGG",
+  "publisher": "HONEY☆EGG",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2020-12-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v37085",
+  "vndbRelease": "r93662",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/HONEY☆EGG_悪卵同人ゲーム「ジュリジャン限定」（PC）.jpg",
+  "brands": [
+   "HONEY☆EGG"
+  ],
+  "publishers": [
+   "HONEY☆EGG"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%82%AA%E5%8D%B5%E5%90%8C%E4%BA%BA%E3%82%B1%E3%82%99%E3%83%BC%E3%83%A0%E3%80%8C%E3%82%B7%E3%82%99%E3%83%A5%E3%83%AA%E3%82%B7%E3%82%99%E3%83%A3%E3%83%B3%E9%99%90%E5%AE%9A%E3%80%8D%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "神様(仮) 学園騒乱編",
+  "nameTbl": "神様(仮) 学園騒乱編（PC）",
+  "brand": "easy-peasy",
+  "publisher": "easy-peasy",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2013-05-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v10562",
+  "vndbRelease": "r21360",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/easy-peasy_神様(仮) 学園騒乱編（PC）.jpg",
+  "brands": [
+   "easy-peasy"
+  ],
+  "publishers": [
+   "easy-peasy"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E7%A5%9E%E6%A7%98%28%E4%BB%AE%29%20%E5%AD%A6%E5%9C%92%E9%A8%92%E4%B9%B1%E7%B7%A8%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "神様(仮) 路地裏繚乱編",
+  "nameTbl": "神様(仮) 路地裏繚乱編（PC）",
+  "brand": "easy-peasy",
+  "publisher": "easy-peasy",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2013-05-24",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v10562",
+  "vndbRelease": "r21360",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/easy-peasy_神様(仮) 路地裏繚乱編（PC）.jpg",
+  "brands": [
+   "easy-peasy"
+  ],
+  "publishers": [
+   "easy-peasy"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E7%A5%9E%E6%A7%98%28%E4%BB%AE%29%20%E8%B7%AF%E5%9C%B0%E8%A3%8F%E7%B9%9A%E4%B9%B1%E7%B7%A8%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "薔薇ノ木ニ薔薇ノ花咲ク ファンディスク",
+  "nameTbl": "薔薇ノ木ニ薔薇ノ花咲ク ファンディスク（PC）",
+  "brand": "Cyc Rosé",
+  "publisher": "Cyc Rosé",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2003-09-26",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v7807",
+  "vndbRelease": "r15645",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Cyc Rosé_薔薇ノ木ニ薔薇ノ花咲ク ファンディスク（PC）.jpg",
+  "brands": [
+   "Cyc Rosé"
+  ],
+  "publishers": [
+   "Cyc Rosé"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%96%94%E8%96%87%E3%83%8E%E6%9C%A8%E3%83%8B%E8%96%94%E8%96%87%E3%83%8E%E8%8A%B1%E5%92%B2%E3%82%AF%20%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "薔薇ノ木ニ薔薇ノ花咲ク 復刻版",
+  "nameTbl": "薔薇ノ木ニ薔薇ノ花咲ク 復刻版（PC）",
+  "brand": "Cyc Rosé",
+  "publisher": "Cyc Rosé",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2023-07-28",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3531",
+  "vndbRelease": "r107539",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Cyc Rosé_薔薇ノ木ニ薔薇ノ花咲ク 復刻版（PC）.jpg",
+  "brands": [
+   "Cyc Rosé"
+  ],
+  "publishers": [
+   "Cyc Rosé"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%96%94%E8%96%87%E3%83%8E%E6%9C%A8%E3%83%8B%E8%96%94%E8%96%87%E3%83%8E%E8%8A%B1%E5%92%B2%E3%82%AF%20%E5%BE%A9%E5%88%BB%E7%89%88%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "贄の町-いろむすび-",
+  "nameTbl": "贄の町-いろむすび-（PC）",
+  "brand": "√ZOMBILiCA",
+  "publisher": "Dramatic Create",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2022-08-26",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v30162",
+  "vndbRelease": "r92867",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/√ZOMBILiCA_贄の町-いろむすび-（PC）.jpg",
+  "brands": [
+   "√ZOMBILiCA"
+  ],
+  "publishers": [
+   "Dramatic Create"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%B4%84%E3%81%AE%E7%94%BA-%E3%81%84%E3%82%8D%E3%82%80%E3%81%99%E3%81%B3-%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "贄の町",
+  "nameTbl": "贄の町（PC）",
+  "brand": "√ZOMBILiCA",
+  "publisher": "Dramatic Create",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2018-06-29",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v22741",
+  "vndbRelease": "r56142",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/√ZOMBILiCA_贄の町（PC）.jpg",
+  "brands": [
+   "√ZOMBILiCA"
+  ],
+  "publishers": [
+   "Dramatic Create"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%B4%84%E3%81%AE%E7%94%BA%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "薔薇ノ木ニ薔薇ノ花咲ク",
+  "nameTbl": "薔薇ノ木ニ薔薇ノ花咲ク（PSP）",
+  "brand": "Cyc Rosé",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "蔷薇向",
+  "release": "2010-12-22",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v3531",
+  "vndbRelease": "r14582",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Cyc Rosé_薔薇ノ木ニ薔薇ノ花咲ク（PSP）.jpg",
+  "brands": [
+   "Cyc Rosé"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E8%96%94%E8%96%87%E3%83%8E%E6%9C%A8%E3%83%8B%E8%96%94%E8%96%87%E3%83%8E%E8%8A%B1%E5%92%B2%E3%82%AF%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "帝國カレイド―万華の革命―",
+  "nameTbl": "帝國カレイド―万華の革命―（NS）",
+  "brand": "OperaHouse Corporation",
+  "publisher": "D3PUBLISHER INC.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2018-03-29",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v16651",
+  "vndbRelease": "r56182",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/OperaHouse Corporation_帝國カレイド―万華の革命―（NS）.jpg",
+  "brands": [
+   "OperaHouse Corporation"
+  ],
+  "publishers": [
+   "D3PUBLISHER INC."
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-14",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%B8%9D%E5%9C%8B%E3%82%AB%E3%83%AC%E3%82%A4%E3%83%89%E2%80%95%E4%B8%87%E8%8F%AF%E3%81%AE%E9%9D%A9%E5%91%BD%E2%80%95%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
+  ]
+ },
+ {
+  "name": "片恋いコントラスト ―collection of branch―",
+  "nameTbl": "片恋いコントラスト ―collection of branch―（NS）",
+  "brand": "Otomate",
+  "publisher": "Frontier Works Inc.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2019-08-22",
+  "transDate": "2026-12-14",
+  "vndb": "https://vndb.org/v21788",
+  "vndbRelease": "r62781",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Otomate_片恋いコントラスト ―collection of branch―（NS）.jpg",
+  "brands": [
+   "Otomate"
+  ],
+  "publishers": [
+   "Frontier Works Inc.",
+   "Idea Factory Co., Ltd."
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-14",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E7%89%87%E6%81%8B%E3%81%84%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%20%E2%80%95collection%20of%20branch%E2%80%95%5B20261214%5D.zip",
+    "d": "2026-12-14"
+   }
   ]
  }
 ]
