@@ -6383,217 +6383,6 @@
   ]
  },
  {
-  "name": "逢魔時 ～怪談ロマンス～",
-  "nameTbl": "逢魔時～怪談ロマンス～（PSP）",
-  "brand": "QuinRose",
-  "publisher": "QuinRose",
-  "plat": "PSP",
-  "orient": "乙女向",
-  "release": "2012-03-29",
-  "transDate": "2026-09-13",
-  "vndb": "https://vndb.org/v8408",
-  "vndbRelease": "r17109",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/QuinRose_逢魔時 ～怪談ロマンス～（PSP）.jpg",
-  "brands": [
-   "QuinRose"
-  ],
-  "publishers": [
-   "QuinRose"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%80%A2%E9%AD%94%E6%99%82%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20260913%5D.zip"
-   }
-  ],
-  "alias": [
-   "Oumagatoki ~Kaidan Romance~",
-   "逢魔时～怪谈罗曼史～",
-   "逢魔时～妖怪恋爱传奇～",
-   "逢魔琪拉拉",
-   "逢魔夕",
-   "逢魔Zi-O"
-  ]
- },
- {
-  "name": "黄昏時 ～怪談ロマンス～",
-  "nameTbl": "黄昏時～怪談ロマンス～（PSP）",
-  "brand": "QuinRose",
-  "publisher": "QuinRose",
-  "plat": "PSP",
-  "orient": "乙女向",
-  "release": "2013-01-31",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v11239",
-  "vndbRelease": "r23060",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/QuinRose_黄昏時 ～怪談ロマンス～（PSP）.jpg",
-  "brands": [
-   "QuinRose"
-  ],
-  "publishers": [
-   "QuinRose"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%BB%84%E6%98%8F%E6%99%82%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "Tasogaredoki ~Kaidan Romance~",
-   "黄昏时～怪谈罗曼史～",
-   "黄昏时的恶作剧",
-   "黄昏酒场",
-   "黄昏旅店",
-   "黄昏之双龙",
-   "黄昏之抹杀",
-   "黄昏之交衣"
-  ]
- },
- {
-  "name": "百鬼夜行 ～怪談ロマンス～",
-  "nameTbl": "百鬼夜行～怪談ロマンス～（PSP）",
-  "brand": "QuinRose",
-  "publisher": "QuinRose",
-  "plat": "PSP",
-  "orient": "乙女向",
-  "release": "2012-10-25",
-  "transDate": "2026-09-13",
-  "vndb": "https://vndb.org/v10255",
-  "vndbRelease": "r20717",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/QuinRose_百鬼夜行 ～怪談ロマンス～（PSP）.jpg",
-  "brands": [
-   "QuinRose"
-  ],
-  "publishers": [
-   "QuinRose"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E7%99%BE%E9%AC%BC%E5%A4%9C%E8%A1%8C%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20260913%5D.zip"
-   }
-  ],
-  "alias": [
-   "Hyakki Yakou ~Kaidan Romance~",
-   "百鬼夜行～怪谈罗曼史～",
-   "百鬼夜行",
-   "百鬼夜行抄",
-   "百鬼夜行联合学园",
-   "百机夜行"
-  ]
- },
- {
-  "name": "百物語 ～怪談ロマンス～",
-  "nameTbl": "百物語～怪談ロマンス～（PSP）",
-  "brand": "QuinRose",
-  "publisher": "QuinRose",
-  "plat": "PSP",
-  "orient": "乙女向",
-  "release": "2013-09-26",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v11904",
-  "vndbRelease": "r24921",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/QuinRose_百物語 ～怪談ロマンス～（PSP）.jpg",
-  "brands": [
-   "QuinRose"
-  ],
-  "publishers": [
-   "QuinRose"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E7%99%BE%E7%89%A9%E8%AA%9E%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "Hyaku Monogatari ~Kaidan Romance~",
-   "百物语～怪谈罗曼史～",
-   "百物语组"
-  ]
- },
- {
-  "name": "死神稼業 ～怪談ロマンス～",
-  "nameTbl": "死神稼業～怪談ロマンス～（PSP）",
-  "brand": "QuinRose",
-  "publisher": "QuinRose",
-  "plat": "PSP",
-  "orient": "乙女向",
-  "release": "2013-03-28",
-  "transDate": "2026-09-13",
-  "vndb": "https://vndb.org/v11500",
-  "vndbRelease": "r23765",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/QuinRose_死神稼業 ～怪談ロマンス～（PSP）.jpg",
-  "brands": [
-   "QuinRose"
-  ],
-  "publishers": [
-   "QuinRose"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E6%AD%BB%E7%A5%9E%E7%A8%BC%E6%A5%AD%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20260913%5D.zip"
-   }
-  ],
-  "alias": [
-   "Shinigami Kagyou ~Kaidan Romance~"
-  ]
- },
- {
-  "name": "死神所業 ～怪談ロマンス～",
-  "nameTbl": "死神所業～怪談ロマンス～（PSP）",
-  "brand": "QuinRose",
-  "publisher": "QuinRose",
-  "plat": "PSP",
-  "orient": "乙女向",
-  "release": "2013-11-14",
-  "transDate": "2026-09-13",
-  "vndb": "https://vndb.org/v12858",
-  "vndbRelease": "r27560",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/QuinRose_死神所業 ～怪談ロマンス～（PSP）.jpg",
-  "brands": [
-   "QuinRose"
-  ],
-  "publishers": [
-   "QuinRose"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E6%AD%BB%E7%A5%9E%E6%89%80%E6%A5%AD%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20260913%5D.zip"
-   }
-  ],
-  "alias": [
-   "Shinigami Shogyou ~Kaidan Romance~"
-  ]
- },
- {
   "name": "アブナイ★恋の捜査室",
   "nameTbl": "アブナイ★恋の捜査室（PSP）",
   "brand": "GignoSystem Japan Inc.",
@@ -9294,38 +9083,6 @@
   ]
  },
  {
-  "name": "ラシエルの箱庭 ～少年と解放の呪文～",
-  "nameTbl": "ラシエルの箱庭 -少年と解放の呪文-（PC）",
-  "brand": "b_works",
-  "publisher": "b_works",
-  "plat": "PC",
-  "orient": "蔷薇向",
-  "release": "2004-07-30",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v2331",
-  "vndbRelease": "r14172",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/b_works_ラシエルの箱庭 ～少年と解放の呪文～（PC）.jpg",
-  "brands": [
-   "b_works"
-  ],
-  "publishers": [
-   "b_works"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A9%E3%82%B7%E3%82%A8%E3%83%AB%E3%81%AE%E7%AE%B1%E5%BA%AD%20-%E5%B0%91%E5%B9%B4%E3%81%A8%E8%A7%A3%E6%94%BE%E3%81%AE%E5%91%AA%E6%96%87-%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "Rashiel no Hakoniwa ~Shounen to Kaihou no Jumon~"
-  ]
- },
- {
   "name": "マギア・ミスティカ－精霊魔術士－",
   "nameTbl": "マギア･ミスティカ -精霊魔術士-（PC）",
   "brand": "b_works",
@@ -9679,40 +9436,6 @@
   ]
  },
  {
-  "name": "東京殺人鬼 学校の怪談",
-  "nameTbl": "東京殺人鬼 学校の怪談（PC）",
-  "brand": "Holicworks Co., Ltd.",
-  "publisher": "Holicworks Co., Ltd.",
-  "plat": "PC",
-  "orient": "蔷薇向",
-  "release": "2024-05-31",
-  "transDate": "2026-03-02",
-  "vndb": "https://vndb.org/v42652",
-  "vndbRelease": "r103707",
-  "lang": "JP",
-  "type": [
-   "补丁 · 未测试"
-  ],
-  "cover": "/img/trans-covers/Holicworks Co., Ltd._東京殺人鬼 学校の怪談（PC）.jpg",
-  "brands": [
-   "Holicworks Co., Ltd."
-  ],
-  "publishers": [
-   "Holicworks Co., Ltd."
-  ],
-  "note": "需要在游戏设置切换字体以防缺字。",
-  "dls": [
-   {
-    "t": "补丁",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5D%E6%9D%B1%E4%BA%AC%E6%AE%BA%E4%BA%BA%E9%AC%BC%20%E5%AD%A6%E6%A0%A1%E3%81%AE%E6%80%AA%E8%AB%87.zip",
-    "d": "2026-03-02"
-   }
-  ],
-  "alias": [
-   "Tokyo Satsujinki Gakkou no Kaidan"
-  ]
- },
- {
   "name": "水都は薄明",
   "nameTbl": "水都は薄明（PC）",
   "brand": "Holicworks Co., Ltd.",
@@ -9742,39 +9465,6 @@
   ],
   "alias": [
    "Suito wa Hakumei"
-  ]
- },
- {
-  "name": "レムレスブルーの午前２時",
-  "nameTbl": "レムレスブルーの午前２時（PC）",
-  "brand": "Kenkou Land",
-  "publisher": "Kenkou Land",
-  "plat": "PC",
-  "orient": "蔷薇向",
-  "release": "2014-11-02",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v19818",
-  "vndbRelease": "r47447",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/Kenkou Land_レムレスブルーの午前２時（PC）.jpg",
-  "brands": [
-   "Kenkou Land"
-  ],
-  "publishers": [
-   "Kenkou Land"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%AC%E3%83%A0%E3%83%AC%E3%82%B9%E3%83%96%E3%83%AB%E3%83%BC%E3%81%AE%E5%8D%88%E5%89%8D%EF%BC%92%E6%99%82%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "Lemures Blue no Gozen 2 Ji",
-   "Lemures Blue's 2 A.M"
   ]
  },
  {
@@ -10482,41 +10172,6 @@
   "alias": [
    "Narisokonai no Yosuga",
    "未成之缘"
-  ]
- },
- {
-  "name": "lesson -レッスン-",
-  "nameTbl": "lesson -レッスン-（PC）",
-  "brand": "parade",
-  "publisher": "parade",
-  "plat": "PC",
-  "orient": "蔷薇向",
-  "release": "2025-09-26",
-  "transDate": "2026-09-15",
-  "vndb": "https://vndb.org/v54472",
-  "vndbRelease": "r131314",
-  "lang": "JP",
-  "type": [
-   "预翻译"
-  ],
-  "cover": "/img/trans-covers/parade_lesson -レッスン-（PC）.jpg",
-  "brands": [
-   "parade"
-  ],
-  "publishers": [
-   "parade"
-  ],
-  "dls": [
-   {
-    "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5Dlesson%20-%E3%83%AC%E3%83%83%E3%82%B9%E3%83%B3-%5B20260915%5D.zip"
-   }
-  ],
-  "alias": [
-   "lesson",
-   "Lesson的week!!",
-   "Lessing",
-   "Lesion"
   ]
  },
  {
@@ -32822,9 +32477,6 @@
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DTu%20Me%20Manques%5B20261214%5D.zip",
     "d": "2026-12-14"
    }
-  ],
-  "alias": [
-   "テュムマンク"
   ]
  },
  {
@@ -33553,9 +33205,6 @@
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DLittlebird%20TrueEyes%5B20261214%5D.zip",
     "d": "2026-12-14"
    }
-  ],
-  "alias": [
-   "リトルバード,トゥルーアイズ"
   ]
  },
  {
@@ -33788,9 +33437,6 @@
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%81%8B%E8%89%B2%E3%81%AE%E7%B5%B5%E5%85%B7%20%E7%89%B9%E5%88%A5%E7%B7%A8%5B20261214%5D.zip",
     "d": "2026-12-14"
    }
-  ],
-  "alias": [
-   "Koiiro no Enogu"
   ]
  },
  {
@@ -33854,9 +33500,6 @@
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E7%B1%A0%E3%83%8E%E4%B8%AD%E3%81%AE%E6%84%9B%E6%83%B3%E6%9B%B2%20%E7%89%B9%E5%88%A5%E7%B7%A8%5B20261214%5D.zip",
     "d": "2026-12-14"
    }
-  ],
-  "alias": [
-   "Kago no Naka no Serenade"
   ]
  },
  {
@@ -34088,9 +33731,2525 @@
     "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PS2/%5BPS2-JP%5D%E4%BB%94%E7%BE%8A%E6%8D%95%E7%8D%B2%E3%82%B1%E3%83%BC%E3%82%AB%E3%82%AF%EF%BC%81%20%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%82%A4%E3%82%BA%E3%83%A9%E3%82%A4%E3%83%95%5B20261214%5D.zip",
     "d": "2026-12-14"
    }
+  ]
+ },
+ {
+  "name": "BEAST Darling! ～けもみみ男子と秘密の寮～",
+  "nameTbl": "BEAST Darling! ～けもみみ男子と秘密の寮～（NS）",
+  "brand": "Caerux Co.,Ltd.",
+  "publisher": "Caerux Co.,Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2018-09-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v24445",
+  "vndbRelease": "r59978",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Caerux Co.,Ltd._BEAST Darling! ～けもみみ男子と秘密の寮～（NS）.jpg",
+  "brands": [
+   "Caerux Co.,Ltd."
+  ],
+  "publishers": [
+   "Caerux Co.,Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DBEAST%20Darling%21%20%EF%BD%9E%E3%81%91%E3%82%82%E3%81%BF%E3%81%BF%E7%94%B7%E5%AD%90%E3%81%A8%E7%A7%98%E5%AF%86%E3%81%AE%E5%AF%AE%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
   ],
   "alias": [
-   "Kohitsuji Hokaku Keikaku! Sweet Boys Life"
+   "Beast Darling! ~Kemomimi Danshi to Himitsu no Ryou~"
+  ]
+ },
+ {
+  "name": "Nightshade／百花百狼",
+  "nameTbl": "Nightshade／百花百狼（NS）",
+  "brand": "Red Entertainment Corporation",
+  "publisher": "D3PUBLISHER INC.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2018-12-20",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v17287",
+  "vndbRelease": "r60142",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Red Entertainment Corporation_Nightshade／百花百狼（NS）.jpg",
+  "brands": [
+   "Red Entertainment Corporation"
+  ],
+  "publishers": [
+   "D3PUBLISHER INC."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5DNightshade%EF%BC%8F%E7%99%BE%E8%8A%B1%E7%99%BE%E7%8B%BC%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Hyakka Hyakurou Sengoku Ninpou-chou",
+   "百花百狼 戦国忍法帖",
+   "Nightshade",
+   "百花百狼 ～战国忍法帖～"
+  ]
+ },
+ {
+  "name": "にゃんらぶ ～私の恋の見つけ方～",
+  "nameTbl": "にゃんらぶ ～私の恋の見つけ方～（NS）",
+  "brand": "OperaHouse Corporation",
+  "publisher": "OperaHouse Corporation",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2018-09-06",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v16647",
+  "vndbRelease": "r59921",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/OperaHouse Corporation_にゃんらぶ ～私の恋の見つけ方～（NS）.jpg",
+  "brands": [
+   "OperaHouse Corporation"
+  ],
+  "publishers": [
+   "OperaHouse Corporation"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%81%AB%E3%82%83%E3%82%93%E3%82%89%E3%81%B6%EF%BD%9E%E7%A7%81%E3%81%AE%E6%81%8B%E3%81%AE%E8%A6%8B%E3%81%A4%E3%81%91%E6%96%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Nyan Love ~Watashi no Koi no Mitsukekata~",
+   "Kitty Love -Way to Look for Love-",
+   "Kitty Love -Way to look for love-"
+  ]
+ },
+ {
+  "name": "アイドルと〇〇しちゃダメですか？",
+  "nameTbl": "アイドルと〇〇しちゃダメですか？（NS）",
+  "brand": "Mikimaki",
+  "publisher": "",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2026-08-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v59457",
+  "vndbRelease": "r163970",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Mikimaki_アイドルと〇〇しちゃダメですか？（NS）.jpg",
+  "brands": [
+   "Mikimaki"
+  ],
+  "publishers": [],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%81%A8%E3%80%87%E3%80%87%E3%81%97%E3%81%A1%E3%82%83%E3%83%80%E3%83%A1%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Idol to 〇〇 Shicha Dame Desu ka?",
+   "Can I Not Fall for Idols?",
+   "아이돌과 〇〇하면 안 되나요?",
+   "不可以和偶像XXX吗？",
+   "アイダメ"
+  ]
+ },
+ {
+  "name": "アル管理人の恋",
+  "nameTbl": "アル管理人の恋（NS）",
+  "brand": "Hase im Haus",
+  "publisher": "PLiCy",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2023-04-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v19919",
+  "vndbRelease": "r106358",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Hase im Haus_アル管理人の恋（NS）.jpg",
+  "brands": [
+   "Hase im Haus"
+  ],
+  "publishers": [
+   "PLiCy"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%A2%E3%83%AB%E7%AE%A1%E7%90%86%E4%BA%BA%E3%81%AE%E6%81%8B%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Aru Kanrinin no Koi",
+   "Dormitory Love",
+   "アル管理人の恋 spring + summer"
+  ]
+ },
+ {
+  "name": "アンジェリーク ルミナライズ",
+  "nameTbl": "アンジェリーク ルミナライズ（NS）",
+  "brand": "Koei Tecmo Holdings Co., Ltd.",
+  "publisher": "Koei Tecmo Holdings Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2021-05-20",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v28833",
+  "vndbRelease": "r73307",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Koei Tecmo Holdings Co., Ltd._アンジェリーク ルミナライズ（NS）.jpg",
+  "brands": [
+   "Koei Tecmo Holdings Co., Ltd."
+  ],
+  "publishers": [
+   "Koei Tecmo Holdings Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AA%E3%83%BC%E3%82%AF%20%E3%83%AB%E3%83%9F%E3%83%8A%E3%83%A9%E3%82%A4%E3%82%BA%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Angelique Luminarise",
+   "安琪莉可 Luminarise",
+   "安琪莉可Luminarise"
+  ]
+ },
+ {
+  "name": "キューピット・パラサイト -Sweet & Spicy Darling.-",
+  "nameTbl": "キューピット・パラサイト -Sweet & Spicy Darling.-（NS）",
+  "brand": "Otomate",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2023-11-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v34022",
+  "vndbRelease": "r87559",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Otomate_キューピット・パラサイト -Sweet & Spicy Darling.-（NS）.jpg",
+  "brands": [
+   "Otomate"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%94%E3%83%83%E3%83%88%E3%83%BB%E3%83%91%E3%83%A9%E3%82%B5%E3%82%A4%E3%83%88%20-Sweet%20%26%20Spicy%20Darling.-%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Cupid Parasite -Sweet & Spicy Darling.-",
+   "Cupid Parasite: Sweet and Spicy Darling",
+   "共生邱比特 -Sweet & Spicy Darling.-"
+  ]
+ },
+ {
+  "name": "キューピット・パラサイト",
+  "nameTbl": "キューピット・パラサイト（NS）",
+  "brand": "Otomate",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2020-08-20",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v25912",
+  "vndbRelease": "r64100",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Otomate_キューピット・パラサイト（NS）.jpg",
+  "brands": [
+   "Otomate"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%94%E3%83%83%E3%83%88%E3%83%BB%E3%83%91%E3%83%A9%E3%82%B5%E3%82%A4%E3%83%88%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Cupid Parasite",
+   "共生邱比特",
+   "共生丘比特",
+   "寄生丘比特",
+   "キューピット・パラサイト<sup>4</sup><a name=\"ref_4\"></a>",
+   "共生邱比特<sup>3</sup><a name=\"ref_3\"></a>"
+  ]
+ },
+ {
+  "name": "ディアマジ -魔法少年学科-",
+  "nameTbl": "ディアマジ -魔法少年学科-（NS）",
+  "brand": "Caerux Co.,Ltd.",
+  "publisher": "Caerux Co.,Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2019-06-06",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v26153",
+  "vndbRelease": "r64910",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Caerux Co.,Ltd._ディアマジ -魔法少年学科-（NS）.jpg",
+  "brands": [
+   "Caerux Co.,Ltd."
+  ],
+  "publishers": [
+   "Caerux Co.,Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%83%87%E3%82%A3%E3%82%A2%E3%83%9E%E3%82%B8%20-%E9%AD%94%E6%B3%95%E5%B0%91%E5%B9%B4%E5%AD%A6%E7%A7%91-%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Dear Magi -Mahou Shounen Gakka-",
+   "ディアマジ ー魔法少年学科ー"
+  ]
+ },
+ {
+  "name": "ドラッグ王子とマトリ姫",
+  "nameTbl": "ドラッグ王子とマトリ姫（NS）",
+  "brand": "coly Inc.",
+  "publisher": "coly Inc.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2023-03-09",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v40406",
+  "vndbRelease": "r99659",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/coly Inc._ドラッグ王子とマトリ姫（NS）.jpg",
+  "brands": [
+   "coly Inc."
+  ],
+  "publishers": [
+   "coly Inc."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E3%83%89%E3%83%A9%E3%83%83%E3%82%B0%E7%8E%8B%E5%AD%90%E3%81%A8%E3%83%9E%E3%83%88%E3%83%AA%E5%A7%AB%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Drug Ouji to Matori Hime"
+  ]
+ },
+ {
+  "name": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった… ～波乱を呼ぶ海賊～",
+  "nameTbl": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった… ～波乱を呼ぶ海賊～（NS）",
+  "brand": "Otomate",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2022-02-10",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v29251",
+  "vndbRelease": "r74608",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Otomate_乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった… ～波乱を呼ぶ海賊～（NS）.jpg",
+  "brands": [
+   "Otomate"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E4%B9%99%E5%A5%B3%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E7%A0%B4%E6%BB%85%E3%83%95%E3%83%A9%E3%82%B0%E3%81%97%E3%81%8B%E3%81%AA%E3%81%84%E6%82%AA%E5%BD%B9%E4%BB%A4%E5%AC%A2%E3%81%AB%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E2%80%A6%20%EF%BD%9E%E6%B3%A2%E4%B9%B1%E3%82%92%E5%91%BC%E3%81%B6%E6%B5%B7%E8%B3%8A%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "轉生成女性向遊戲只有毀滅 END 的壞人大小姐 ～掀起波瀾的海盜～",
+   "转生成女性向游戏只有毁灭END的坏人大小姐",
+   "转生恶役只好拔除破灭旗标…",
+   "转生成为了只有乙女游戏破灭Flag的邪恶大小姐",
+   "转生成女性向游戏里尽是毁灭FLAG的反派千金了"
+  ]
+ },
+ {
+  "name": "妖かし恋戯曲",
+  "nameTbl": "妖かし恋戯曲（NS）",
+  "brand": "OperaHouse Corporation",
+  "publisher": "",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2018-04-26",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v16652",
+  "vndbRelease": "r62132",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/OperaHouse Corporation_妖かし恋戯曲（NS）.jpg",
+  "brands": [
+   "OperaHouse Corporation"
+  ],
+  "publishers": [],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E5%A6%96%E3%81%8B%E3%81%97%E6%81%8B%E6%88%AF%E6%9B%B2%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Ayakashi Koi Gikyoku"
+  ]
+ },
+ {
+  "name": "深淵のユカラ",
+  "nameTbl": "深淵のユカラ（NS）",
+  "brand": "LocaGames",
+  "publisher": "LocaGames",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2023-12-07",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v39593",
+  "vndbRelease": "r115172",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/LocaGames_深淵のユカラ（NS）.jpg",
+  "brands": [
+   "LocaGames"
+  ],
+  "publishers": [
+   "LocaGames"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%B7%B1%E6%B7%B5%E3%81%AE%E3%83%A6%E3%82%AB%E3%83%A9%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Shin'en no Yukar",
+   "Yukar From The Abyss",
+   "深渊的叙事诗",
+   "深淵的敘事詩"
+  ]
+ },
+ {
+  "name": "軍靴をはいた猫",
+  "nameTbl": "軍靴をはいた猫（NS）",
+  "brand": "Primula",
+  "publisher": "PROTOTYPE",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2020-06-18",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v22122",
+  "vndbRelease": "r69671",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Primula_軍靴をはいた猫（NS）.jpg",
+  "brands": [
+   "Primula"
+  ],
+  "publishers": [
+   "PROTOTYPE"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E8%BB%8D%E9%9D%B4%E3%82%92%E3%81%AF%E3%81%84%E3%81%9F%E7%8C%AB%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Gunka o Haita Neko",
+   "穿军靴的猫",
+   "軍猫"
+  ]
+ },
+ {
+  "name": "遙かなる時空の中で7",
+  "nameTbl": "遙かなる時空の中で7（NS）",
+  "brand": "Koei Tecmo Holdings Co., Ltd.",
+  "publisher": "Koei Tecmo Holdings Co., Ltd.",
+  "plat": "NS",
+  "orient": "乙女向",
+  "release": "2020-06-18",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v26558",
+  "vndbRelease": "r66424",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Koei Tecmo Holdings Co., Ltd._遙かなる時空の中で7（NS）.jpg",
+  "brands": [
+   "Koei Tecmo Holdings Co., Ltd."
+  ],
+  "publishers": [
+   "Koei Tecmo Holdings Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E9%81%99%E3%81%8B%E3%81%AA%E3%82%8B%E6%99%82%E7%A9%BA%E3%81%AE%E4%B8%AD%E3%81%A77%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Harukanaru Toki no Naka de 7",
+   "遙遠時空７",
+   "遥远时空中7",
+   "遥远时空7"
+  ]
+ },
+ {
+  "name": "Lethe",
+  "nameTbl": "Lethe（PC）",
+  "brand": "Yuniu",
+  "publisher": "Yuniu",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2012-06-15",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v43859",
+  "vndbRelease": "r105813",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Yuniu_Lethe（PC）.jpg",
+  "brands": [
+   "Yuniu"
+  ],
+  "publishers": [
+   "Yuniu"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DLethe%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Lethe(Aria)",
+   "Lethal Dose Paranoid",
+   "LETTER(白上吹雪)",
+   "Letter song",
+   "Lethaeus"
+  ]
+ },
+ {
+  "name": "Love chase",
+  "nameTbl": "Love chase（PC）",
+  "brand": "Imaginary Garden",
+  "publisher": "Imaginary Garden",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2015-03-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v17338",
+  "vndbRelease": "r39900",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Imaginary Garden_Love chase（PC）.jpg",
+  "brands": [
+   "Imaginary Garden",
+   "Mr,Escapism"
+  ],
+  "publishers": [
+   "Imaginary Garden"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DLove%20chase%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "美食的俘虏 ED4"
+  ]
+ },
+ {
+  "name": "Pistole Magier",
+  "nameTbl": "Pistole Magier（PC）",
+  "brand": "Blu Lunetta",
+  "publisher": "Blu Lunetta",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2015-12-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v25844",
+  "vndbRelease": "r63937",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Blu Lunetta_Pistole Magier（PC）.jpg",
+  "brands": [
+   "Blu Lunetta",
+   "Neko to Shinjuu"
+  ],
+  "publishers": [
+   "Blu Lunetta"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DPistole%20Magier%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "ピストーレ・マーギア"
+  ]
+ },
+ {
+  "name": "なつこい ～夏休み、古泉の部屋に行きました。作文っ!～",
+  "nameTbl": "なつこい ～夏休み、古泉の部屋に行きました。作文っ!～（PC）",
+  "brand": "Natsukoi Seisaku Iinkai",
+  "publisher": "Natsukoi Seisaku Iinkai",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2009-08-14",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v24458",
+  "vndbRelease": "r60010",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Natsukoi Seisaku Iinkai_なつこい ～夏休み、古泉の部屋に行きました。作文っ!～（PC）.jpg",
+  "brands": [
+   "Natsukoi Seisaku Iinkai"
+  ],
+  "publishers": [
+   "Natsukoi Seisaku Iinkai"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%81%AA%E3%81%A4%E3%81%93%E3%81%84%20%EF%BD%9E%E5%A4%8F%E4%BC%91%E3%81%BF%E3%80%81%E5%8F%A4%E6%B3%89%E3%81%AE%E9%83%A8%E5%B1%8B%E3%81%AB%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82%E4%BD%9C%E6%96%87%E3%81%A3%21%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "なつこい ～夏休み、古泉の部屋に行きました。作文っ!?～"
+  ]
+ },
+ {
+  "name": "ぷり・プリ ～PRINCE×PRINCE～",
+  "nameTbl": "ぷり・プリ ～PRINCE×PRINCE～（PC）",
+  "brand": "Amanatto",
+  "publisher": "Willplus Co., Ltd.",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2005-06-17",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3558",
+  "vndbRelease": "r6892",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Amanatto_ぷり・プリ ～PRINCE×PRINCE～（PC）.jpg",
+  "brands": [
+   "Amanatto"
+  ],
+  "publishers": [
+   "Willplus Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%81%B7%E3%82%8A%E3%83%BB%E3%83%97%E3%83%AA%EF%BD%9EPRINCE%C3%97PRINCE%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Puri-Puri ~PRINCE×PRINCE~",
+   "王子×王子PRINCE×PRINCE"
+  ]
+ },
+ {
+  "name": "アリスと夢の国の住人たち",
+  "nameTbl": "アリスと夢の国の住人たち（PC）",
+  "brand": "Kanatasou.",
+  "publisher": "Kanatasou.",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2017-12-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v22336",
+  "vndbRelease": "r55015",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kanatasou._アリスと夢の国の住人たち（PC）.jpg",
+  "brands": [
+   "Kanatasou."
+  ],
+  "publishers": [
+   "Kanatasou."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%82%A2%E3%83%AA%E3%82%B9%E3%81%A8%E5%A4%A2%E3%81%AE%E5%9B%BD%E3%81%AE%E4%BD%8F%E4%BA%BA%E3%81%9F%E3%81%A1%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Alice to Yume no Kuni no Juunin-tachi"
+  ]
+ },
+ {
+  "name": "トライアングル - Triangle",
+  "nameTbl": "トライアングル - Triangle（PC）",
+  "brand": "Imaginary Garden",
+  "publisher": "Imaginary Garden",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2013-05-28",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v26453",
+  "vndbRelease": "r66007",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Imaginary Garden_トライアングル - Triangle（PC）.jpg",
+  "brands": [
+   "Imaginary Garden"
+  ],
+  "publishers": [
+   "Imaginary Garden"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B0%E3%83%AB%20-%20Triangle%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Triangle",
+   "トライアングル",
+   "Triangle(闪耀色彩)",
+   "Triangle(灼眼的夏娜)",
+   "TRIANGLE STRATEGY",
+   "Triangle Message",
+   "TRYANGLE"
+  ]
+ },
+ {
+  "name": "フィリアに集う羊たちの唄",
+  "nameTbl": "フィリアに集う羊たちの唄（PC）",
+  "brand": "Belladonna",
+  "publisher": "Belladonna",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2019-02-22",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v25395",
+  "vndbRelease": "r62428",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Belladonna_フィリアに集う羊たちの唄（PC）.jpg",
+  "brands": [
+   "Belladonna"
+  ],
+  "publishers": [
+   "Belladonna"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%95%E3%82%A3%E3%83%AA%E3%82%A2%E3%81%AB%E9%9B%86%E3%81%86%E7%BE%8A%E3%81%9F%E3%81%A1%E3%81%AE%E5%94%84%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Philia ni Tsudou Hitsuji-tachi no Uta"
+  ]
+ },
+ {
+  "name": "ブラインドプリズム ～Before sweets～",
+  "nameTbl": "ブラインドプリズム ～Before sweets～（PC）",
+  "brand": "Ka*Kuu",
+  "publisher": "Ka*Kuu",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2013-01-28",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v16317",
+  "vndbRelease": "r37319",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Ka_Kuu_ブラインドプリズム ～Before sweets～（PC）.jpg",
+  "brands": [
+   "Ka*Kuu"
+  ],
+  "publishers": [
+   "Ka*Kuu"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%20%EF%BD%9EBefore%20sweets%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Blind Prism ~Before Sweets~"
+  ]
+ },
+ {
+  "name": "ブラインドプリズム ～First Love～",
+  "nameTbl": "ブラインドプリズム ～First Love～（PC）",
+  "brand": "Ka*Kuu",
+  "publisher": "Ka*Kuu",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2014-08-15",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v16316",
+  "vndbRelease": "r37316",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Ka_Kuu_ブラインドプリズム ～First Love～（PC）.jpg",
+  "brands": [
+   "Ka*Kuu"
+  ],
+  "publishers": [
+   "Ka*Kuu"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%20%EF%BD%9EFirst%20Love%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Blind Prism ~First Love~"
+  ]
+ },
+ {
+  "name": "ブラインドプリズム ～Melty Snow～",
+  "nameTbl": "ブラインドプリズム ～Melty Snow～（PC）",
+  "brand": "Ka*Kuu",
+  "publisher": "Ka*Kuu",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2015-12-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v16671",
+  "vndbRelease": "r38259",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Ka_Kuu_ブラインドプリズム ～Melty Snow～（PC）.jpg",
+  "brands": [
+   "Ka*Kuu"
+  ],
+  "publishers": [
+   "Ka*Kuu"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%20%EF%BD%9EMelty%20Snow%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Blind Prism ~Melty Snow~"
+  ]
+ },
+ {
+  "name": "ブラインドプリズム ～Rainy Season～",
+  "nameTbl": "ブラインドプリズム ～Rainy Season～（PC）",
+  "brand": "Ka*Kuu",
+  "publisher": "Ka*Kuu",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2013-08-12",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v14931",
+  "vndbRelease": "r33168",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Ka_Kuu_ブラインドプリズム ～Rainy Season～（PC）.jpg",
+  "brands": [
+   "Ka*Kuu"
+  ],
+  "publishers": [
+   "Ka*Kuu"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%20%EF%BD%9ERainy%20Season%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Blind Prism ~Rainy Season~"
+  ]
+ },
+ {
+  "name": "ホシナガルソラ",
+  "nameTbl": "ホシナガルソラ（PC）",
+  "brand": "Monochrome Cat",
+  "publisher": "Monochrome Cat",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2018-12-24",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v31679",
+  "vndbRelease": "r81425",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Monochrome Cat_ホシナガルソラ（PC）.jpg",
+  "brands": [
+   "Monochrome Cat"
+  ],
+  "publishers": [
+   "Monochrome Cat"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%9B%E3%82%B7%E3%83%8A%E3%82%AC%E3%83%AB%E3%82%BD%E3%83%A9%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Hoshinagaru Sora"
+  ]
+ },
+ {
+  "name": "マスカレード ～地獄学園SODOMU～",
+  "nameTbl": "マスカレード ～地獄学園SODOMU～（PC）",
+  "brand": "PIL/SLASH",
+  "publisher": "PIL/SLASH",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2007-05-10",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v1401",
+  "vndbRelease": "r7858",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/PIL_SLASH_マスカレード ～地獄学園SODOMU～（PC）.jpg",
+  "brands": [
+   "PIL/SLASH"
+  ],
+  "publishers": [
+   "PIL/SLASH"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%89%EF%BD%9E%E5%9C%B0%E7%8D%84%E5%AD%A6%E5%9C%92SODOMU%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Masquerade ~Jigoku Gakuen SO/DO/MU~",
+   "マスカレード～地獄学園SO/DO/MU～",
+   "Masquerade: Hell Academy",
+   "マスカレード"
+  ]
+ },
+ {
+  "name": "ミスティリオン ～少女の福音～",
+  "nameTbl": "ミスティリオン ～少女の福音～（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2016-11-26",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v20042",
+  "vndbRelease": "r48193",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_ミスティリオン ～少女の福音～（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%9F%E3%82%B9%E3%83%86%E3%82%A3%E3%83%AA%E3%82%AA%E3%83%B3%EF%BD%9E%E5%B0%91%E5%A5%B3%E3%81%AE%E7%A6%8F%E9%9F%B3%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Mysterion ~Shoujo no Fukuin~",
+   "Sacrament"
+  ]
+ },
+ {
+  "name": "メイド★はじめました ～ご主人様のお世話いたします～",
+  "nameTbl": "メイド★はじめました ～ご主人様のお世話いたします～（PC）",
+  "brand": "VividColor",
+  "publisher": "VividColor",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2007-12-28",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v1527",
+  "vndbRelease": "r30526",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/VividColor_メイド★はじめました ～ご主人様のお世話いたします～（PC）.jpg",
+  "brands": [
+   "VividColor"
+  ],
+  "publishers": [
+   "VividColor"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A1%E3%82%A4%E3%83%89%E2%98%85%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%20%EF%BD%9E%E3%81%94%E4%B8%BB%E4%BA%BA%E6%A7%98%E3%81%AE%E3%81%8A%E4%B8%96%E8%A9%B1%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Maid★Hajimemashita ~Goshujin-sama no Osewa Itashimasu~"
+  ]
+ },
+ {
+  "name": "人魚の秘薬は恋の呪文",
+  "nameTbl": "人魚の秘薬は恋の呪文（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2015-05-14",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v18106",
+  "vndbRelease": "r41917",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_人魚の秘薬は恋の呪文（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E4%BA%BA%E9%AD%9A%E3%81%AE%E7%A7%98%E8%96%AC%E3%81%AF%E6%81%8B%E3%81%AE%E5%91%AA%E6%96%87%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Ningyo no Hiyaku wa Koi no Jumon"
+  ]
+ },
+ {
+  "name": "俺の下であがけ",
+  "nameTbl": "俺の下であがけ（PC）",
+  "brand": "Alice Blue",
+  "publisher": "Alice Blue",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2002-11-29",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v1395",
+  "vndbRelease": "r2731",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Alice Blue_俺の下であがけ（PC）.jpg",
+  "brands": [
+   "Alice Blue"
+  ],
+  "publishers": [
+   "Alice Blue"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E4%BF%BA%E3%81%AE%E4%B8%8B%E3%81%A7%E3%81%82%E3%81%8C%E3%81%91%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Ore no Shita de Agake"
+  ]
+ },
+ {
+  "name": "光の姫 魔法綺譚",
+  "nameTbl": "光の姫 魔法綺譚（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2016-07-08",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v19038",
+  "vndbRelease": "r45149",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_光の姫 魔法綺譚（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%85%89%E3%81%AE%E5%A7%AB%20%E9%AD%94%E6%B3%95%E7%B6%BA%E8%AD%9A%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Hikari no Hime: Mahou Kitan",
+   "Magical Fable: The Princess of Light"
+  ]
+ },
+ {
+  "name": "剣が花に沈むとき",
+  "nameTbl": "剣が花に沈むとき（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2017-06-24",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v21385",
+  "vndbRelease": "r52189",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_剣が花に沈むとき（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%89%A3%E3%81%8C%E8%8A%B1%E3%81%AB%E6%B2%88%E3%82%80%E3%81%A8%E3%81%8D%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Ken ga Hana ni Shizumu Toki"
+  ]
+ },
+ {
+  "name": "君が変わるためのススメ",
+  "nameTbl": "君が変わるためのススメ（PC）",
+  "brand": "Shimoshiro Shiro",
+  "publisher": "Shimoshiro Shiro",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2024-05-17",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v44560",
+  "vndbRelease": "r107290",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Shimoshiro Shiro_君が変わるためのススメ（PC）.jpg",
+  "brands": [
+   "Shimoshiro Shiro"
+  ],
+  "publishers": [
+   "Shimoshiro Shiro"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%90%9B%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E3%82%B9%E3%82%B9%E3%83%A1%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Kimi ga Kawaru Tame no Susume"
+  ]
+ },
+ {
+  "name": "哀紡ぎ、哀映し",
+  "nameTbl": "哀紡ぎ、哀映し（PC）",
+  "brand": "Noraneko Kikaku",
+  "publisher": "Noraneko Kikaku",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2015-08-15",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v19045",
+  "vndbRelease": "r45178",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Noraneko Kikaku_哀紡ぎ、哀映し（PC）.jpg",
+  "brands": [
+   "Noraneko Kikaku"
+  ],
+  "publishers": [
+   "Noraneko Kikaku"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%93%80%E7%B4%A1%E3%81%8E%E3%80%81%E5%93%80%E6%98%A0%E3%81%97%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Kanashimitsumugi, Aiutsushi.",
+   "哀紡ぎ、哀映し。"
+  ]
+ },
+ {
+  "name": "喰蝶花",
+  "nameTbl": "喰蝶花（PC）",
+  "brand": "α",
+  "publisher": "",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2006-03-31",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3515",
+  "vndbRelease": "r6817",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/α_喰蝶花（PC）.jpg",
+  "brands": [
+   "α"
+  ],
+  "publishers": [],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%96%B0%E8%9D%B6%E8%8A%B1%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Choukui no Hana"
+  ]
+ },
+ {
+  "name": "女神の天秤",
+  "nameTbl": "女神の天秤（PC）",
+  "brand": "Hensoku Helical Gear",
+  "publisher": "Imaginary Garden",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2013-01-19",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v13749",
+  "vndbRelease": "r29782",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Hensoku Helical Gear_女神の天秤（PC）.jpg",
+  "brands": [
+   "Hensoku Helical Gear",
+   "Imaginary Garden"
+  ],
+  "publishers": [
+   "Imaginary Garden"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E5%A5%B3%E7%A5%9E%E3%81%AE%E5%A4%A9%E7%A7%A4%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Megami no Tenbin"
+  ]
+ },
+ {
+  "name": "恋時雨 ～八百八町夢物語～",
+  "nameTbl": "恋時雨 ～八百八町夢物語～（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2001-11-09",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3487",
+  "vndbRelease": "r6763",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_恋時雨 ～八百八町夢物語～（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%81%8B%E6%99%82%E9%9B%A8%EF%BD%9E%E5%85%AB%E7%99%BE%E5%85%AB%E7%94%BA%E5%A4%A2%E7%89%A9%E8%AA%9E%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Koishigure ~Happyakuya Chou Yume Monogatari~",
+   "恋时雨",
+   "恋如雨止"
+  ]
+ },
+ {
+  "name": "愛の花だより",
+  "nameTbl": "愛の花だより（PC）",
+  "brand": "MIZUBLUE GAMES",
+  "publisher": "MIZUBLUE GAMES",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2025-06-12",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v56913",
+  "vndbRelease": "r136960",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/MIZUBLUE GAMES_愛の花だより（PC）.jpg",
+  "brands": [
+   "MIZUBLUE GAMES"
+  ],
+  "publishers": [
+   "MIZUBLUE GAMES"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%84%9B%E3%81%AE%E8%8A%B1%E3%81%A0%E3%82%88%E3%82%8A%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Ai no Hanadayori",
+   "Love Blossoms News"
+  ]
+ },
+ {
+  "name": "春の霧雨",
+  "nameTbl": "春の霧雨（PC）",
+  "brand": "Yuniu",
+  "publisher": "Yuniu",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2014-08-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v59506",
+  "vndbRelease": "r142364",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Yuniu_春の霧雨（PC）.jpg",
+  "brands": [
+   "Yuniu"
+  ],
+  "publishers": [
+   "Yuniu"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%98%A5%E3%81%AE%E9%9C%A7%E9%9B%A8%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Haru no Kirisame"
+  ]
+ },
+ {
+  "name": "暗い日曜日－Sombre Dimanche－",
+  "nameTbl": "暗い日曜日－Sombre Dimanche－（PC）",
+  "brand": "ZIGZAG",
+  "publisher": "ZIGZAG",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2009-09-13",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v2567",
+  "vndbRelease": "r11372",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/ZIGZAG_暗い日曜日－Sombre Dimanche－（PC）.jpg",
+  "brands": [
+   "ZIGZAG"
+  ],
+  "publishers": [
+   "ZIGZAG"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%9A%97%E3%81%84%E6%97%A5%E6%9B%9C%E6%97%A5%EF%BC%8DSombre%20Dimanche%EF%BC%8D%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Kurai Nichiyoubi - Sombre Dimanche",
+   "黑色星期天"
+  ]
+ },
+ {
+  "name": "月下の契り 特別編",
+  "nameTbl": "月下の契り 特別編（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2006-03-10",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v15048",
+  "vndbRelease": "r30590",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_月下の契り 特別編（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%9C%88%E4%B8%8B%E3%81%AE%E5%A5%91%E3%82%8A%20%E7%89%B9%E5%88%A5%E7%B7%A8%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Gekka no Chigiri Tokubetsu Hen"
+  ]
+ },
+ {
+  "name": "月下の契り",
+  "nameTbl": "月下の契り（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2006-03-10",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3463",
+  "vndbRelease": "r6733",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_月下の契り（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%9C%88%E4%B8%8B%E3%81%AE%E5%A5%91%E3%82%8A%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Gekka no Chigiri"
+  ]
+ },
+ {
+  "name": "東京陰陽師",
+  "nameTbl": "東京陰陽師（PC）",
+  "brand": "Tyrant",
+  "publisher": "Tyrant",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2014-06-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v11769",
+  "vndbRelease": "r24470",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Tyrant_東京陰陽師（PC）.jpg",
+  "brands": [
+   "Tyrant"
+  ],
+  "publishers": [
+   "Tyrant"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%9D%B1%E4%BA%AC%E9%99%B0%E9%99%BD%E5%B8%AB%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Tokyo Onmyouji ~Tengenjibashi Rei no Baai~",
+   "東京陰陽師～天現寺橋怜の場合～",
+   "Tokyo Onmyoji -The Tale of Rei Tengenjibashi-"
+  ]
+ },
+ {
+  "name": "桜坂一丁目一番地",
+  "nameTbl": "桜坂一丁目一番地（PC）",
+  "brand": "Unicorn-B",
+  "publisher": "Unicorn-B",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2006-02-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3611",
+  "vndbRelease": "r6960",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Unicorn-B_桜坂一丁目一番地（PC）.jpg",
+  "brands": [
+   "Unicorn-B"
+  ],
+  "publishers": [
+   "Unicorn-B"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%A1%9C%E5%9D%82%E4%B8%80%E4%B8%81%E7%9B%AE%E4%B8%80%E7%95%AA%E5%9C%B0%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Sakurazaka Icchoume Ichiban Chi",
+   "樱坂一丁目一番地",
+   "櫻坂一丁目一番地"
+  ]
+ },
+ {
+  "name": "桜雪",
+  "nameTbl": "桜雪（PC）",
+  "brand": "Puppet",
+  "publisher": "Puppet",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2004-12-03",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3563",
+  "vndbRelease": "r6902",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Puppet_桜雪（PC）.jpg",
+  "brands": [
+   "Puppet"
+  ],
+  "publishers": [
+   "Puppet"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%A1%9C%E9%9B%AA%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Sakura Yuki"
+  ]
+ },
+ {
+  "name": "流寓街夢 ～ガラスの中の翼～",
+  "nameTbl": "流寓街夢 ～ガラスの中の翼～（PC）",
+  "brand": "Neco-inco",
+  "publisher": "Neco-inco",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2004-12-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v13085",
+  "vndbRelease": "r28200",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Neco-inco_流寓街夢 ～ガラスの中の翼～（PC）.jpg",
+  "brands": [
+   "Neco-inco"
+  ],
+  "publishers": [
+   "Neco-inco"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%B5%81%E5%AF%93%E8%A1%97%E5%A4%A2%EF%BD%9E%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E4%B8%AD%E3%81%AE%E7%BF%BC%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Ryuuguu Gaimu ~Garasu no Naka no Tsubasa~"
+  ]
+ },
+ {
+  "name": "耽美な鎖",
+  "nameTbl": "耽美な鎖（PC）",
+  "brand": "Belladonna",
+  "publisher": "Belladonna",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2017-08-04",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v31894",
+  "vndbRelease": "r82020",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Belladonna_耽美な鎖（PC）.jpg",
+  "brands": [
+   "Belladonna",
+   "Magic House"
+  ],
+  "publishers": [
+   "Belladonna",
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%80%BD%E7%BE%8E%E3%81%AA%E9%8E%96%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Tanbi na Kusari"
+  ]
+ },
+ {
+  "name": "臨海合宿",
+  "nameTbl": "臨海合宿（PC）",
+  "brand": "Scarecrow",
+  "publisher": "Scarecrow",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2007-10-26",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v1396",
+  "vndbRelease": "r2732",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Scarecrow_臨海合宿（PC）.jpg",
+  "brands": [
+   "Scarecrow",
+   "β-pink"
+  ],
+  "publishers": [
+   "Scarecrow",
+   "β-pink"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%87%A8%E6%B5%B7%E5%90%88%E5%AE%BF%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Rinkai Gasshuku"
+  ]
+ },
+ {
+  "name": "花の都の爆弾娘",
+  "nameTbl": "花の都の爆弾娘（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2010-11-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v10703",
+  "vndbRelease": "r21728",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_花の都の爆弾娘（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%8A%B1%E3%81%AE%E9%83%BD%E3%81%AE%E7%88%86%E5%BC%BE%E5%A8%98%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Hana no Miyako no Bakudan Musume"
+  ]
+ },
+ {
+  "name": "蒼の刻印 ～BLUE TEMPEST～",
+  "nameTbl": "蒼の刻印 ～BLUE TEMPEST～（PC）",
+  "brand": "Marine Heart",
+  "publisher": "Marine Heart",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2002-03-29",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3503",
+  "vndbRelease": "r6803",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Marine Heart_蒼の刻印 ～BLUE TEMPEST～（PC）.jpg",
+  "brands": [
+   "Marine Heart"
+  ],
+  "publishers": [
+   "Marine Heart"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%92%BC%E3%81%AE%E5%88%BB%E5%8D%B0%EF%BD%9EBLUE%20TEMPEST%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Aoi no Kokuin ~BLUE TEMPEST~"
+  ]
+ },
+ {
+  "name": "貴方の仮面の外し方★リマスター版",
+  "nameTbl": "貴方の仮面の外し方★リマスター版（PC）",
+  "brand": "ROSEVERTE",
+  "publisher": "ROSEVERTE",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2022-03-04",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v16788",
+  "vndbRelease": "r85043",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/ROSEVERTE_貴方の仮面の外し方★リマスター版（PC）.jpg",
+  "brands": [
+   "ROSEVERTE"
+  ],
+  "publishers": [
+   "ROSEVERTE"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%B2%B4%E6%96%B9%E3%81%AE%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A4%96%E3%81%97%E6%96%B9%E2%98%85%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E7%89%88%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Anata no Kamen no Hazushikata",
+   "貴方の仮面の外し方",
+   "How to Take Off Your Mask",
+   "가면을 벗는 방법",
+   "Как снять маску"
+  ]
+ },
+ {
+  "name": "赤ずきんと迷いの森",
+  "nameTbl": "赤ずきんと迷いの森（PC）",
+  "brand": "Calameliatorte",
+  "publisher": "Calameliatorte",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2011-08-18",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v6256",
+  "vndbRelease": "r24236",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Calameliatorte_赤ずきんと迷いの森（PC）.jpg",
+  "brands": [
+   "Calameliatorte"
+  ],
+  "publishers": [
+   "Calameliatorte"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%B5%A4%E3%81%9A%E3%81%8D%E3%82%93%E3%81%A8%E8%BF%B7%E3%81%84%E3%81%AE%E6%A3%AE%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Akazukin to Mayoi no Mori"
+  ]
+ },
+ {
+  "name": "迷い込んだゲストは？",
+  "nameTbl": "迷い込んだゲストは？（PC）",
+  "brand": "Kirue",
+  "publisher": "Kirue",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2017-01-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v21611",
+  "vndbRelease": "r52848",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kirue_迷い込んだゲストは？（PC）.jpg",
+  "brands": [
+   "Kirue",
+   "Renge",
+   "Yuniu"
+  ],
+  "publishers": [
+   "Kirue"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E8%BF%B7%E3%81%84%E8%BE%BC%E3%82%93%E3%81%A0%E3%82%B2%E3%82%B9%E3%83%88%E3%81%AF%EF%BC%9F%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Mayoikonda Guest wa?"
+  ]
+ },
+ {
+  "name": "関守神 ～再演～",
+  "nameTbl": "関守神 ～再演～（PC）",
+  "brand": "SHIONO",
+  "publisher": "Studio Sputnik",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2024-04-22",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v41556",
+  "vndbRelease": "r122000",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/SHIONO_関守神 ～再演～（PC）.jpg",
+  "brands": [
+   "SHIONO"
+  ],
+  "publishers": [
+   "Studio Sputnik"
+  ],
+  "note": "含DLC。",
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%96%A2%E5%AE%88%E7%A5%9E%EF%BD%9E%E5%86%8D%E6%BC%94%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Sekimori Gami",
+   "関守神",
+   "Guardian Goddess",
+   "Богиня-страж",
+   "关守神",
+   "關守神"
+  ]
+ },
+ {
+  "name": "風の殺意- It's a long way round -",
+  "nameTbl": "風の殺意- It's a long way round -（PC）",
+  "brand": "Ritz software",
+  "publisher": "Ritz software",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2006-08-18",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v3579",
+  "vndbRelease": "r6924",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Ritz software_風の殺意- It's a long way round -（PC）.jpg",
+  "brands": [
+   "Ritz software"
+  ],
+  "publishers": [
+   "Ritz software"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%A2%A8%E3%81%AE%E6%AE%BA%E6%84%8F-%20It%27s%20a%20long%20way%20round%20-%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Kaze no Satsui -It's a Long Way Round-"
+  ]
+ },
+ {
+  "name": "鴇色に萌ゆる心 茜色に燃ゆる記憶",
+  "nameTbl": "鴇色に萌ゆる心 茜色に燃ゆる記憶（PC）",
+  "brand": "Magic House",
+  "publisher": "Magic House",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2017-03-28",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v19746",
+  "vndbRelease": "r50653",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Magic House_鴇色に萌ゆる心 茜色に燃ゆる記憶（PC）.jpg",
+  "brands": [
+   "Magic House"
+  ],
+  "publishers": [
+   "Magic House"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%B4%87%E8%89%B2%E3%81%AB%E8%90%8C%E3%82%86%E3%82%8B%E5%BF%83%20%E8%8C%9C%E8%89%B2%E3%81%AB%E7%87%83%E3%82%86%E3%82%8B%E8%A8%98%E6%86%B6%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Tokiiro ni Moyuru Kokoro Akaneiro ni Moyuru Kioku"
+  ]
+ },
+ {
+  "name": "黒夜蝶",
+  "nameTbl": "黒夜蝶（PC）",
+  "brand": "*Gin no Suzuran*",
+  "publisher": "*Gin no Suzuran*",
+  "plat": "PC",
+  "orient": "乙女向",
+  "release": "2021-10-31",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v32844",
+  "vndbRelease": "r84824",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Gin no Suzuran__黒夜蝶（PC）.jpg",
+  "brands": [
+   "*Gin no Suzuran*"
+  ],
+  "publishers": [
+   "*Gin no Suzuran*"
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E9%BB%92%E5%A4%9C%E8%9D%B6%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Kokuyo Chou",
+   "黑夜游行",
+   "黑夜子",
+   "黑夜女神",
+   "黑凤蝶",
+   "黑夜的孩子",
+   "黑夜深红"
+  ]
+ },
+ {
+  "name": "紫の焔",
+  "nameTbl": "紫の焔（PS2）",
+  "brand": "Bmate ★",
+  "publisher": "Idea Factory Co., Ltd.",
+  "plat": "PS2",
+  "orient": "蔷薇向",
+  "release": "2008-11-27",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v25120",
+  "vndbRelease": "r61645",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Bmate ★_紫の焔（PS2）.jpg",
+  "brands": [
+   "Bmate ★"
+  ],
+  "publishers": [
+   "Idea Factory Co., Ltd."
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PS2/%5BPS2-JP%5D%E7%B4%AB%E3%81%AE%E7%84%94%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Shi no Homura"
+  ]
+ },
+ {
+  "name": "lesson -レッスン-",
+  "nameTbl": "lesson -レッスン-（PC）",
+  "brand": "parade",
+  "publisher": "",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2025-09-26",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v54472",
+  "vndbRelease": "",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/parade_lesson -レッスン-（PC）.jpg",
+  "brands": [
+   "parade"
+  ],
+  "publishers": [],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5Dlesson%20-%E3%83%AC%E3%83%83%E3%82%B9%E3%83%B3-%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "lesson",
+   "Lesson的week!!",
+   "Lessing",
+   "Lesion"
+  ]
+ },
+ {
+  "name": "ラシエルの箱庭 ～少年と解放の呪文～",
+  "nameTbl": "ラシエルの箱庭 ～少年と解放の呪文～（PC）",
+  "brand": "b_works",
+  "publisher": "b_works",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2004-07-30",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v2331",
+  "vndbRelease": "r14172",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/b_works_ラシエルの箱庭 ～少年と解放の呪文～（PC）.jpg",
+  "brands": [
+   "b_works"
+  ],
+  "publishers": [
+   "b_works"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%A9%E3%82%B7%E3%82%A8%E3%83%AB%E3%81%AE%E7%AE%B1%E5%BA%AD%EF%BC%8D%E5%B0%91%E5%B9%B4%E3%81%A8%E8%A7%A3%E6%94%BE%E3%81%AE%E5%91%AA%E6%96%87%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Rashiel no Hakoniwa ~Shounen to Kaihou no Jumon~"
+  ]
+ },
+ {
+  "name": "レムレスブルーの午前２時",
+  "nameTbl": "レムレスブルーの午前２時（PC）",
+  "brand": "Kenkou Land",
+  "publisher": "Kenkou Land",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2014-11-02",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v19818",
+  "vndbRelease": "r47447",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Kenkou Land_レムレスブルーの午前２時（PC）.jpg",
+  "brands": [
+   "Kenkou Land"
+  ],
+  "publishers": [
+   "Kenkou Land"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E3%83%AC%E3%83%A0%E3%83%AC%E3%82%B9%E3%83%96%E3%83%AB%E3%83%BC%E3%81%AE%E5%8D%88%E5%89%8D%EF%BC%92%E6%99%82%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Lemures Blue no Gozen 2 Ji",
+   "Lemures Blue's 2 A.M"
+  ]
+ },
+ {
+  "name": "死神所業 ～怪談ロマンス～",
+  "nameTbl": "死神所業 ～怪談ロマンス～（PSP）",
+  "brand": "QuinRose",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "乙女向",
+  "release": "2013-11-14",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v12858",
+  "vndbRelease": "r27560",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/QuinRose_死神所業 ～怪談ロマンス～（PSP）.jpg",
+  "brands": [
+   "QuinRose"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E6%AD%BB%E7%A5%9E%E6%89%80%E6%A5%AD%20%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Shinigami Shogyou ~Kaidan Romance~"
+  ]
+ },
+ {
+  "name": "死神稼業 ～怪談ロマンス～",
+  "nameTbl": "死神稼業 ～怪談ロマンス～（PSP）",
+  "brand": "QuinRose",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "乙女向",
+  "release": "2013-03-28",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v11500",
+  "vndbRelease": "r23765",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/QuinRose_死神稼業 ～怪談ロマンス～（PSP）.jpg",
+  "brands": [
+   "QuinRose"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E6%AD%BB%E7%A5%9E%E7%A8%BC%E6%A5%AD%20%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Shinigami Kagyou ~Kaidan Romance~"
+  ]
+ },
+ {
+  "name": "百物語 ～怪談ロマンス～",
+  "nameTbl": "百物語 ～怪談ロマンス～（PSP）",
+  "brand": "QuinRose",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "乙女向",
+  "release": "2013-09-26",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v11904",
+  "vndbRelease": "r24921",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/QuinRose_百物語 ～怪談ロマンス～（PSP）.jpg",
+  "brands": [
+   "QuinRose"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E7%99%BE%E7%89%A9%E8%AA%9E%20%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Hyaku Monogatari ~Kaidan Romance~",
+   "百物语～怪谈罗曼史～",
+   "百物语组"
+  ]
+ },
+ {
+  "name": "百鬼夜行 ～怪談ロマンス～",
+  "nameTbl": "百鬼夜行 ～怪談ロマンス～（PSP）",
+  "brand": "QuinRose",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "乙女向",
+  "release": "2012-10-25",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v10255",
+  "vndbRelease": "r20717",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/QuinRose_百鬼夜行 ～怪談ロマンス～（PSP）.jpg",
+  "brands": [
+   "QuinRose"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E7%99%BE%E9%AC%BC%E5%A4%9C%E8%A1%8C%20%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Hyakki Yakou ~Kaidan Romance~",
+   "百鬼夜行～怪谈罗曼史～",
+   "百鬼夜行",
+   "百鬼夜行抄",
+   "百鬼夜行联合学园",
+   "百鬼夜王",
+   "百机夜行"
+  ]
+ },
+ {
+  "name": "逢魔時 ～怪談ロマンス～",
+  "nameTbl": "逢魔時 ～怪談ロマンス～（PSP）",
+  "brand": "QuinRose",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "乙女向",
+  "release": "2012-03-29",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v8408",
+  "vndbRelease": "r17109",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/QuinRose_逢魔時 ～怪談ロマンス～（PSP）.jpg",
+  "brands": [
+   "QuinRose"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%80%A2%E9%AD%94%E6%99%82%20%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Oumagatoki ~Kaidan Romance~",
+   "逢魔时～怪谈罗曼史～",
+   "逢魔时～妖怪恋爱传奇～",
+   "逢魔琪拉拉",
+   "逢魔夕",
+   "逢魔Zi-O"
+  ]
+ },
+ {
+  "name": "黄昏時 ～怪談ロマンス～",
+  "nameTbl": "黄昏時 ～怪談ロマンス～（PSP）",
+  "brand": "QuinRose",
+  "publisher": "QuinRose",
+  "plat": "PSP",
+  "orient": "乙女向",
+  "release": "2013-01-31",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v11239",
+  "vndbRelease": "r23060",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/QuinRose_黄昏時 ～怪談ロマンス～（PSP）.jpg",
+  "brands": [
+   "QuinRose"
+  ],
+  "publishers": [
+   "QuinRose"
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "重新翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%BB%84%E6%98%8F%E6%99%82%20%EF%BD%9E%E6%80%AA%E8%AB%87%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9%EF%BD%9E%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   }
+  ],
+  "alias": [
+   "Tasogaredoki ~Kaidan Romance~",
+   "黄昏时～怪谈罗曼史～",
+   "黄昏时的恶作剧",
+   "黄昏酒场",
+   "黄昏旅店",
+   "黄昏之双龙",
+   "黄昏之抹杀",
+   "黄昏之交衣"
+  ]
+ },
+ {
+  "name": "東京殺人鬼 学校の怪談",
+  "nameTbl": "東京殺人鬼 学校の怪談（PC）",
+  "brand": "Holicworks Co., Ltd.",
+  "publisher": "Holicworks Co., Ltd.",
+  "plat": "PC",
+  "orient": "蔷薇向",
+  "release": "2024-05-31",
+  "transDate": "2026-12-17",
+  "vndb": "https://vndb.org/v42652",
+  "vndbRelease": "r103707",
+  "lang": "JP",
+  "type": [
+   "预翻译",
+   "补丁 · 未测试"
+  ],
+  "cover": "/img/trans-covers/Holicworks Co., Ltd._東京殺人鬼 学校の怪談（PC）.jpg",
+  "brands": [
+   "Holicworks Co., Ltd."
+  ],
+  "publishers": [
+   "Holicworks Co., Ltd."
+  ],
+  "note": "需要在游戏设置切换字体以防缺字。",
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-17",
+    "ev": "新增预翻译"
+   }
+  ],
+  "dls": [
+   {
+    "t": "预翻译",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5D%E6%9D%B1%E4%BA%AC%E6%AE%BA%E4%BA%BA%E9%AC%BC%20%E5%AD%A6%E6%A0%A1%E3%81%AE%E6%80%AA%E8%AB%87%5B20261217%5D.zip",
+    "d": "2026-12-17"
+   },
+   {
+    "t": "补丁",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E8%A1%A5%E4%B8%81/%5BPC-JP%5D%E6%9D%B1%E4%BA%AC%E6%AE%BA%E4%BA%BA%E9%AC%BC%20%E5%AD%A6%E6%A0%A1%E3%81%AE%E6%80%AA%E8%AB%87.zip",
+    "d": "2026-03-02"
+   }
+  ],
+  "alias": [
+   "Tokyo Satsujinki Gakkou no Kaidan"
   ]
  }
 ]
