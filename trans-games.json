@@ -31960,12 +31960,13 @@
   "plat": "NS",
   "orient": "乙女向",
   "release": "2026-12-10",
-  "transDate": "2026-12-11",
+  "transDate": "2026-12-20",
   "vndb": "https://vndb.org/v56767",
   "vndbRelease": "r136590",
   "lang": "JP",
   "type": [
-   "预翻译"
+   "预翻译",
+   "补丁"
   ],
   "cover": "/img/trans-covers/Design Factory Co., Ltd._薄桜鬼異聞 ベレジンスキーの魔女（NS）.jpg",
   "brands": [
@@ -31975,10 +31976,23 @@
   "publishers": [
    "Idea Factory Co., Ltd."
   ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-20",
+    "ev": "新增补丁，更新预翻译"
+   }
+  ],
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E8%96%84%E6%A1%9C%E9%AC%BC%E7%95%B0%E8%81%9E%20%E3%83%99%E3%83%AC%E3%82%B8%E3%83%B3%E3%82%B9%E3%82%AD%E3%83%BC%E3%81%AE%E9%AD%94%E5%A5%B3%5B20261211%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E8%96%84%E6%A1%9C%E9%AC%BC%E7%95%B0%E8%81%9E%20%E3%83%99%E3%83%AC%E3%82%B8%E3%83%B3%E3%82%B9%E3%82%AD%E3%83%BC%E3%81%AE%E9%AD%94%E5%A5%B3%5B20261220%5D.zip",
+    "d": "2026-12-20"
+   },
+   {
+    "t": "补丁",
+    "u": "https://www.otoame.top/47748d6b?resourceId=3577",
+    "d": "2026-12-20"
    }
   ],
   "alias": [
@@ -36254,6 +36268,42 @@
   ],
   "alias": [
    "Tokyo Satsujinki Gakkou no Kaidan"
+  ]
+ },
+ {
+  "name": "東京24区 -祈-",
+  "nameTbl": "東京24区 -祈-（NS）",
+  "brand": "Holicworks Co., Ltd.",
+  "publisher": "Dramatic Create",
+  "plat": "NS",
+  "orient": "蔷薇向",
+  "release": "2022-03-24",
+  "transDate": "2026-12-18",
+  "vndb": "https://vndb.org/v25712",
+  "vndbRelease": "r80169",
+  "lang": "JP",
+  "type": [
+   "预翻译"
+  ],
+  "cover": "/img/trans-covers/Holicworks Co., Ltd._東京24区 -祈-（NS）.jpg",
+  "brands": [
+   "Holicworks Co., Ltd."
+  ],
+  "publishers": [
+   "Dramatic Create"
+  ],
+  "note": "预翻译由林林制作，博主代发。",
+  "dls": [
+   {
+    "t": "预翻译",
+    "label": "预翻译by林林",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/NS/%5BNS-JP%5D%E6%9D%B1%E4%BA%AC24%E5%8C%BA%20-%E7%A5%88-%5B20261218%5D%5B%E5%88%B6%E4%BD%9Cby%E6%9E%97%E6%9E%97%5D.zip",
+    "d": "2026-12-18"
+   }
+  ],
+  "alias": [
+   "Tokyo 24-ku",
+   "東京２４区"
   ]
  }
 ]
