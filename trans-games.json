@@ -10310,40 +10310,6 @@
   ]
  },
  {
-  "name": "Bewitching Sinners",
-  "nameTbl": "Bewitching Sinners（英文）（PC）",
-  "brand": "Ceylon Entertainment",
-  "publisher": "Miss Xero",
-  "plat": "PC",
-  "orient": [
-   "乙女向",
-   "蔷薇向"
-  ],
-  "release": "2024-04-19",
-  "transDate": "2024-09-29",
-  "vndb": "https://vndb.org/v41700",
-  "vndbRelease": "r113237",
-  "lang": "JP",
-  "type": [
-   "补丁 · 未测试"
-  ],
-  "cover": "/img/trans-covers/Ceylon Entertainment_Bewitching Sinners（PC）.jpg",
-  "brands": [
-   "Ceylon Entertainment",
-   "Miss Xero"
-  ],
-  "publishers": [
-   "Miss Xero"
-  ],
-  "dls": [
-   {
-    "t": "补丁",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E5%85%B6%E4%BB%96/%E8%A1%A5%E4%B8%81/PC/%5BPC-JP%5DBewitching%20Sinners%5B20240929%5D.zip",
-    "d": "2024-09-29"
-   }
-  ]
- },
- {
   "name": "酷罪を受けるべき者",
   "nameTbl": "酷罪を受けるべき者（PC）",
   "brand": "agony/禁飼育",
