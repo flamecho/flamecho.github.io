@@ -3767,7 +3767,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2011-09-15",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v7716",
   "vndbRelease": "r15483",
   "lang": "JP",
@@ -3785,7 +3785,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E6%9C%88%E8%8F%AF%E7%B9%9A%E4%B9%B1ROMANCE%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E6%9C%88%E8%8F%AF%E7%B9%9A%E4%B9%B1ROMANCE%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
@@ -3801,7 +3809,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2011-10-20",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v8063",
   "vndbRelease": "r16252",
   "lang": "JP",
@@ -3819,7 +3827,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E7%A5%9E%E3%81%AA%E3%82%8B%E5%90%9B%E3%81%A8%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E7%A5%9E%E3%81%AA%E3%82%8B%E5%90%9B%E3%81%A8%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
@@ -3934,7 +3950,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-08-09",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v10418",
   "vndbRelease": "r47387",
   "lang": "JP",
@@ -3952,7 +3968,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DL.G.S%20%EF%BD%9E%E6%96%B0%E8%AA%AC%20%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9%EF%BD%9E%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DL.G.S%20%EF%BD%9E%E6%96%B0%E8%AA%AC%20%E5%B0%81%E7%A5%9E%E6%BC%94%E7%BE%A9%EF%BD%9E%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
@@ -4001,7 +4025,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2012-12-20",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v10419",
   "vndbRelease": "r21073",
   "lang": "JP",
@@ -4019,7 +4043,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DGlass%20Heart%20Princess%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DGlass%20Heart%20Princess%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
@@ -4035,7 +4067,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2013-11-07",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v12571",
   "vndbRelease": "r26815",
   "lang": "JP",
@@ -4053,7 +4085,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DGlass%20Heart%20Princess%20PLATINUM%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5DGlass%20Heart%20Princess%20PLATINUM%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
@@ -6614,7 +6654,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2014-04-24",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v13039",
   "vndbRelease": "r27998",
   "lang": "JP",
@@ -6631,7 +6671,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%BB%92%E9%9B%AA%E5%A7%AB%EF%BD%9E%E3%82%B9%E3%83%8E%E3%82%A6%E3%83%BB%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%EF%BD%9E%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%BB%92%E9%9B%AA%E5%A7%AB%20%EF%BD%9E%E3%82%B9%E3%83%8E%E3%82%A6%E3%83%BB%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%EF%BD%9E%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
@@ -6652,7 +6700,7 @@
   "plat": "PSP",
   "orient": "乙女向",
   "release": "2014-12-04",
-  "transDate": "2026-09-13",
+  "transDate": "2026-12-22",
   "vndb": "https://vndb.org/v15816",
   "vndbRelease": "r35765",
   "lang": "JP",
@@ -6669,7 +6717,15 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%BB%92%E9%9B%AA%E5%A7%AB%EF%BD%9E%E3%82%B9%E3%83%8E%E3%82%A6%E3%83%BB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%EF%BD%9E%5B20260913%5D.zip"
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E4%B9%99%E5%A5%B3%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PSP/%5BPSP-JP%5D%E9%BB%92%E9%9B%AA%E5%A7%AB%20%EF%BD%9E%E3%82%B9%E3%83%8E%E3%82%A6%E3%83%BB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%EF%BD%9E%5B20261222%5D.zip",
+    "d": "2026-12-22"
+   }
+  ],
+  "retrans": true,
+  "history": [
+   {
+    "d": "2026-12-22",
+    "ev": "重新翻译"
    }
   ],
   "alias": [
