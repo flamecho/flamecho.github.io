@@ -36205,21 +36205,21 @@
   ]
  },
  {
-  "name": "MoonCaliz -the last Elpis-",
-  "nameTbl": "MoonCaliz -the last Elpis-（PC）",
+  "name": "MoonCaliz -ムーンカリス-",
+  "nameTbl": "MoonCaliz -ムーンカリス-（PC）",
   "brand": "*Gin no Suzuran*",
   "publisher": "*Gin no Suzuran*",
   "plat": "PC",
   "orient": "蔷薇向",
-  "release": "2024-03-14",
+  "release": "2024-02-14",
   "transDate": "2026-12-20",
-  "vndb": "https://vndb.org/v64537",
-  "vndbRelease": "r154794",
+  "vndb": "https://chii.in/subject/522085",
+  "vndbRelease": "",
   "lang": "JP",
   "type": [
    "预翻译"
   ],
-  "cover": "/img/trans-covers/Gin no Suzuran__MoonCaliz -the last Elpis-（PC）.jpg",
+  "cover": "/img/trans-covers/Gin no Suzuran__MoonCaliz -ムーンカリス-（PC）.jpg",
   "brands": [
    "*Gin no Suzuran*"
   ],
@@ -36229,12 +36229,13 @@
   "dls": [
    {
     "t": "预翻译",
-    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DMoonCaliz%20-the%20last%20Elpis-%5B20261220%5D.zip",
+    "u": "https://github.com/flamecho/flamecho-translation-patch/raw/main/%E8%94%B7%E8%96%87%E5%90%91/%E9%A2%84%E7%BF%BB%E8%AF%91/PC/%5BPC-JP%5DMoonCaliz%20-%E3%83%A0%E3%83%BC%E3%83%B3%E3%82%AB%E3%83%AA%E3%82%B9-%5B20261220%5D.zip",
     "d": "2026-12-20"
    }
   ],
   "alias": [
-   "MoonCaliz -the last \"Elpis\"-"
+   "MoonCaliz -the last \"Elpis\"-",
+   "MoonCaliz -the last Elpis-"
   ]
  },
  {
