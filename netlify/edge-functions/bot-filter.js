@@ -65,7 +65,12 @@ export default async function handler(request, context) {
 }
 
 export const config = {
+  // 全站都进函数会把纯静态库/样式/脚本也算成 Edge 调用（实测首页 104 个同源请求里
+  // /css、/js、/lib、/pluginsSrc、/zhheo 约 66 个）。排除这些静态目录后，每页约 36 个
+  // 请求仍走防护（HTML 文档、/img/、/fonts/、json/xml 数据），1M 调用/月可支撑的
+  // 整页冷加载从约 1 万次提到约 2.7 万次。静态库不含页面数据，爬虫拿不到 HTML 仍被 403。
   path: '/*',
+  excludedPath: ['/css/*', '/js/*', '/lib/*', '/pluginsSrc/*', '/zhheo/*'],
   rateLimit: {
     windowLimit: 600,
     windowSize: 60,
