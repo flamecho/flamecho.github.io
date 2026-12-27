@@ -1,0 +1,10 @@
+# 防「本站页面被其它站 iframe 嵌入」。
+# 只加 headers，不写 [build]，避免覆盖 Netlify 后台里已有的构建命令/发布目录设置。
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    Content-Security-Policy = "frame-ancestors 'self'"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"

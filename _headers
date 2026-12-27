@@ -1,0 +1,10 @@
+# Netlify 响应头（_headers 放在发布根目录即生效，且该文件本身不会被公开访问）。
+# 部署仓库根 = public 内容（hexo deploy 推送 public/**），所以源文件放 source/_headers，
+# 并在 _config.yml 的 include 里登记（Hexo 默认忽略下划线开头的文件，登记后才会复制到 public/）。
+# 与 netlify.toml 的 [[headers]] 保持一致（那边是同一套值，双保险）。
+/*
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
