@@ -4,4 +4,32 @@ Disallow: /archives/
 Disallow: /categories/
 Disallow: /tags/
 Disallow: /page/
+
+# ===== 屏蔽 AI 训练/抓取类爬虫（2026-12）=====
+# 只拦「训练/语料抓取」用途的 UA，不动 Googlebot / Bingbot / Baiduspider 等搜索引擎，
+# 因此不影响正常 SEO 收录；Google-Extended 只管 Gemini 训练，同样不影响 Google 搜索。
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
 Sitemap: https://www.flamecho.top/sitemap.txt

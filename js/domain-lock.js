@@ -1,0 +1,1 @@
+!function(){if(-1===["www.flamecho.top","flamecho.top","flamecho.github.io","flamecho.netlify.app","twikoo.netlify.app","localhost","127.0.0.1"].indexOf(location.hostname)||window.top!==window.self){try{window.stop()}catch(o){}try{document.documentElement.innerHTML=""}catch(o){}location.replace("https://www.flamecho.top/")}}();
