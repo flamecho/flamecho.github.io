@@ -8,3 +8,22 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/js/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/css/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/lib/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/pluginsSrc/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/img/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/fonts/*
+  Cache-Control: public, max-age=604800, must-revalidate
+/font/*
+  Cache-Control: public, max-age=604800, must-revalidate
+/trans-games.json
+  Cache-Control: public, max-age=60, must-revalidate
+/guide-games.json
+  Cache-Control: public, max-age=60, must-revalidate

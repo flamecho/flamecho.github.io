@@ -61,7 +61,20 @@ export default async function handler(request, context) {
     }
   }
 
-  return context.next();
+  const upstream = await context.next({sendConditionalRequest: true});
+  const response = new Response(upstream.body, upstream);
+  response.headers.set('X-Frame-Options','SAMEORIGIN');
+  if (!response.headers.has('Content-Security-Policy')) response.headers.set('Content-Security-Policy',"frame-ancestors 'self'");
+  response.headers.set('X-Content-Type-Options','nosniff');
+  response.headers.set('Referrer-Policy','strict-origin-when-cross-origin');
+  response.headers.set('Permissions-Policy','camera=(), microphone=(), geolocation=()');
+  if (response.status !== 200 && response.status !== 304) return response;
+  const data = ['/trans-games.json', '/guide-games.json'].includes(url.pathname);
+  if (data || isAsset(url.pathname)) {
+    const seconds = data ? 60 : (/\.(woff2?|[ot]tf|eot)$/i.test(url.pathname) ? 604800 : 86400);
+    response.headers.set('Cache-Control', 'public, max-age=' + seconds + ', must-revalidate');
+  }
+  return response;
 }
 
 export const config = {
