@@ -501,11 +501,11 @@
     position: relative;
     flex: 0 0 108px;
     width: 108px;
-    height: 150px;              /* 高度固定；宽度由图片原比例自适应 */
+    aspect-ratio: 108 / 150;
+    align-self: flex-start;
     border-radius: 8px;
     background: transparent;    /* 外框本身不可见，只用于限制尺寸 */
-    /* 不设 overflow:hidden：横向封面已在图片预处理阶段裁好，
-       若在此裁切会把图片阴影截成一条硬边 */
+    /* 所有尺寸共用桌面封面比例，保留图片自身的圆角和阴影。 */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -514,13 +514,23 @@
 .ts-cover img {
     height: 100%;               /* 高度撑满外框 */
     width: auto;                /* 宽度按原比例，不被拉伸 */
-    max-width: none;
+    min-width: 0;
+    max-width: 100%;
+    object-fit: cover;
     display: block;
     border-radius: 8px;                             /* 圆角作用于图片本身 */
     box-shadow: 0 0 10px rgba(0, 0, 0, .3);         /* 与 /games/ 一致的图片阴影 */
     opacity: 0;
     transition: opacity .3s;
 }
+
+/* 宽图优先保留人物或片名，避开菜单。 */
+.ts-cover img[alt="Break Chance Memento"] { object-position: 48% center; }
+.ts-cover img[alt="D.Nd: Poisoned"] { object-position: 32% center; }
+.ts-cover img[alt="Love Impact"] { object-position: 94% center; }
+.ts-cover img[alt="Night at the Hospital"] { object-position: 99% center; }
+.ts-cover img[alt="Tales Of Y-Gakuen - Chapter 1"] { object-position: 2% center; }
+.ts-cover img[alt="Tales Of Y-Gakuen - Chapter 2"] { object-position: 2% center; }
 
 .ts-cover img.ts-loaded {
     opacity: 1;
@@ -919,7 +929,6 @@ a.ts-name:hover,
     .ts-cover {
         flex: 0 0 92px;
         width: 92px;
-        height: 128px;          /* 保持 108:150 的比例 */
     }
 
     .ts-name {
