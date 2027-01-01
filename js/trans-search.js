@@ -157,6 +157,12 @@
         var downloads = g.dls || [];
         var patches = downloads.filter(function (d) { return isPatchType(d.t); });
         var pretrans = downloads.filter(function (d) { return d.t === '预翻译'; });
+        if (!patches.length && pretrans.length > 1) {
+            var reviewed = pretrans.filter(function (d) { return isProofread(g, d); });
+            if (reviewed.length === 1 && reviewed[0].label === '校对by加盐') {
+                return '仅代发版本已校对。';
+            }
+        }
         if (!patches.length || !pretrans.length) return '';
         var patchDone = patches.some(function (d) { return isProofread(g, d); });
         var pretransDone = pretrans.some(function (d) { return isProofread(g, d); });
